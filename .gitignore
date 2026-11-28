@@ -1,0 +1,16 @@
+# Bases de datos BLAST locales (ocupan de cientos de MB a varios GB)
+datos/16S_ribosomal_RNA/
+datos/swissprot/
+datos/genoma_humano/
+*.tar.gz
+*.fna
+*.fna.gz
+
+# Búsquedas online del NCBI aún pendientes (identificador temporal)
+*.rid
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/

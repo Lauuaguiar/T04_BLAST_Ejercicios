@@ -1,0 +1,908 @@
+Consulta: sp|P69905|HBA_HUMAN Hemoglobin subunit alpha OS=Homo sapiens OX=9606 GN=HBA1 PE=1 SV=2
+Longitud: 142 aa
+MVLSPADKTNVKAAWGKVGAHAGEYGAEALERMFLSFPTTKTYFPHFDLSHGSAQVKGHGKKVADALTNAVAHVDDMPNALSALSDLHAHKLRVDPVNFKLLSHCLLVTLAAHLPAEFTPAVHASLDKFLASVSTVLTSKYR
+[local] blastp.exe -query .\datos\ej4_hemoglobina_alfa_humana.fasta -db .\datos\swissprot\swissprot -out .\resultados\ej4_blastp_swissprot_local.xml -num_threads 4 -outfmt 5 -evalue 1e-5 -max_target_seqs 1000
+
+##############################################################################
+LOCAL) blastp contra Swiss-Prot - 10 mejores resultados
+##############################################################################
+
+Consulta: sp|P69905|HBA_HUMAN Hemoglobin subunit alpha OS=Homo sapiens OX=9606 GN=HBA1 PE=1 SV=2
+Longitud de la consulta: 142
+Hits encontrados: 818
+
+#1  sp|P69905.2|
+    RecName: Full=Hemoglobin subunit alpha; AltName: Full=Alpha-globin; AltName: Ful
+    E-value: 1.99e-100 | Bitscore: 287.0 | Score: 733
+    Identidad: 142/142 (100.0 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 100.0 %
+
+#2  sp|P01923.1|
+    RecName: Full=Hemoglobin subunit alpha; AltName: Full=Alpha-globin; AltName: Ful
+    E-value: 1.07e-98 | Bitscore: 282.3 | Score: 721
+    Identidad: 140/141 (99.3 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 99.3 % | Cobertura subject: 100.0 %
+
+#3  sp|Q9TS35.2|
+    RecName: Full=Hemoglobin subunit alpha-1; AltName: Full=Alpha-1-globin; AltName:
+    E-value: 2.39e-98 | Bitscore: 281.6 | Score: 719
+    Identidad: 140/142 (98.6 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 100.0 %
+
+#4  sp|P06635.2|
+    RecName: Full=Hemoglobin subunit alpha; AltName: Full=Alpha-globin; AltName: Ful
+    E-value: 3.58e-98 | Bitscore: 281.2 | Score: 718
+    Identidad: 139/142 (97.9 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 100.0 %
+
+#5  sp|P01924.1|
+    RecName: Full=Hemoglobin subunit alpha; AltName: Full=Alpha-globin; AltName: Ful
+    E-value: 3.01e-97 | Bitscore: 278.9 | Score: 712
+    Identidad: 138/141 (97.9 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 99.3 % | Cobertura subject: 100.0 %
+
+#6  sp|P63107.2|
+    RecName: Full=Hemoglobin subunit alpha; AltName: Full=Alpha-globin; AltName: Ful
+    E-value: 3.32e-97 | Bitscore: 278.9 | Score: 712
+    Identidad: 138/142 (97.2 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 100.0 %
+
+#7  sp|P67817.2|
+    RecName: Full=Hemoglobin subunit alpha; AltName: Full=Alpha-globin; AltName: Ful
+    E-value: 1.15e-96 | Bitscore: 277.3 | Score: 708
+    Identidad: 137/142 (96.5 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 100.0 %
+
+#8  sp|Q9TS34.2|
+    RecName: Full=Hemoglobin subunit alpha-2; AltName: Full=Alpha-2-globin; AltName:
+    E-value: 1.34e-96 | Bitscore: 277.3 | Score: 708
+    Identidad: 137/142 (96.5 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 100.0 %
+
+#9  sp|P18972.1|
+    RecName: Full=Hemoglobin subunit alpha; AltName: Full=Alpha-globin; AltName: Ful
+    E-value: 1.41e-96 | Bitscore: 276.9 | Score: 707
+    Identidad: 137/141 (97.2 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 99.3 % | Cobertura subject: 100.0 %
+
+#10  sp|P01926.2|
+    RecName: Full=Hemoglobin subunit alpha; AltName: Full=Alpha-globin; AltName: Ful
+    E-value: 3.68e-96 | Bitscore: 276.2 | Score: 705
+    Identidad: 137/142 (96.5 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 100.0 %
+
+Resumen por especie:
+Pos  Especie                           Ident.  Cob. Q   Bits   E-value
+  1  Homo sapiens                      100.0%  100.0%  287.0  2.0e-100
+  2  Gorilla gorilla gorilla            99.3%   99.3%  282.3   1.1e-98
+  3  Hylobates lar                      98.6%  100.0%  281.6   2.4e-98
+  4  Pongo pygmaeus                     97.9%  100.0%  281.2   3.6e-98
+  5  Semnopithecus entellus             97.9%   99.3%  278.9   3.0e-97
+  6  Macaca fuscata fuscata             97.2%  100.0%  278.9   3.3e-97
+  7  Ateles geoffroyi                   96.5%  100.0%  277.3   1.1e-96
+  8  Hylobates lar                      96.5%  100.0%  277.3   1.3e-96
+  9  Mico argentatus                    97.2%   99.3%  276.9   1.4e-96
+ 10  Chlorocebus aethiops               96.5%  100.0%  276.2   3.7e-96
+
+##############################################################################
+Todos los resultados significativos (E < 1e-5): 818
+##############################################################################
+ Pos  Proteína                               Especie                            Ident.   E-value
+   1  Hemoglobin subunit alpha               Homo sapiens                       100.0%  2.0e-100
+   2  Hemoglobin subunit alpha               Gorilla gorilla gorilla             99.3%   1.1e-98
+   3  Hemoglobin subunit alpha-1             Hylobates lar                       98.6%   2.4e-98
+   4  Hemoglobin subunit alpha               Pongo pygmaeus                      97.9%   3.6e-98
+   5  Hemoglobin subunit alpha               Semnopithecus entellus              97.9%   3.0e-97
+   6  Hemoglobin subunit alpha               Macaca fuscata fuscata              97.2%   3.3e-97
+   7  Hemoglobin subunit alpha               Ateles geoffroyi                    96.5%   1.1e-96
+   8  Hemoglobin subunit alpha-2             Hylobates lar                       96.5%   1.3e-96
+   9  Hemoglobin subunit alpha               Mico argentatus                     97.2%   1.4e-96
+  10  Hemoglobin subunit alpha               Chlorocebus aethiops                96.5%   3.7e-96
+  11  Hemoglobin subunit alpha-A/Q/R/T       Macaca fascicularis                 97.2%   4.3e-96
+  12  Hemoglobin subunit alpha               Sapajus apella                      95.8%   4.4e-96
+  13  Hemoglobin subunit alpha               Saguinus oedipus                    96.5%   1.0e-95
+  14  Hemoglobin subunit alpha-1/2/3         Macaca assamensis                   97.2%   1.1e-95
+  15  Hemoglobin subunit alpha               Leontocebus fuscicollis             96.5%   1.2e-95
+  16  Hemoglobin subunit alpha               Cebus capucinus                     95.7%   4.1e-95
+  17  Hemoglobin subunit alpha-1/2           Macaca sinica                       96.5%   4.7e-95
+  18  Hemoglobin subunit alpha-1/2/3         Macaca nemestrina                   96.5%   6.7e-95
+  19  Hemoglobin subunit alpha-1/2           Macaca arctoides                    96.5%   1.7e-94
+  20  Hemoglobin subunit alpha               Piliocolobus badius                 95.1%   2.5e-94
+  21  Hemoglobin subunit alpha               Saguinus mystax                     95.7%   2.8e-94
+  22  Hemoglobin subunit alpha               Nycticebus coucang                  93.6%   1.3e-92
+  23  Hemoglobin subunit alpha-B             Otolemur crassicaudatus             92.3%   2.0e-92
+  24  Hemoglobin subunit alpha-3             Pan troglodytes                     88.7%   3.5e-92
+  25  Hemoglobin subunit alpha-3             Gorilla gorilla gorilla             89.4%   5.6e-92
+  26  Hemoglobin subunit alpha-A             Otolemur crassicaudatus             92.3%   6.9e-92
+  27  Hemoglobin subunit alpha-1/2           Mandrillus sphinx                   93.6%   9.1e-92
+  28  Hemoglobin subunit alpha               Loris tardigradus                   92.9%   1.5e-91
+  29  Hemoglobin subunit alpha               Cephalopachus bancanus              91.5%   1.6e-91
+  30  Hemoglobin subunit alpha               Myotis velifer                      90.8%   2.9e-91
+  31  Hemoglobin subunit alpha               Papio anubis                        92.3%   1.3e-90
+  32  Hemoglobin subunit alpha               Cercocebus atys                     92.9%   1.6e-90
+  33  Hemoglobin subunit alpha               Cynopterus sphinx                   90.1%   2.3e-90
+  34  Hemoglobin subunit alpha               Rousettus aegyptiacus               90.1%   5.6e-90
+  35  Hemoglobin subunit alpha               Antrozous pallidus                  90.1%   8.7e-90
+  36  Hemoglobin subunit alpha               Theropithecus gelada                91.5%   3.3e-89
+  37  Hemoglobin subunit alpha               Tamias merriami                     90.1%   4.4e-89
+  38  Hemoglobin subunit alpha               Taphozous georgianus                90.1%   9.5e-89
+  39  Hemoglobin subunit alpha               Ctenodactylus gundi                 88.7%   1.2e-88
+  40  Hemoglobin subunit alpha               Macrotus californicus               89.4%   1.4e-88
+  41  Hemoglobin subunit alpha               Meles meles                         88.7%   1.7e-88
+  42  Hemoglobin subunit alpha               Eulemur fulvus fulvus               89.4%   2.1e-88
+  43  Hemoglobin subunit alpha               Pipistrellus abramus                89.5%   2.8e-88
+  44  Hemoglobin subunit alpha               Pteropus alecto                     87.2%   4.0e-88
+  45  Hemoglobin subunit alpha-1             Varecia variegata                   87.9%   4.6e-88
+  46  Hemoglobin subunit alpha-2             Varecia variegata                   87.9%   7.3e-88
+  47  Hemoglobin subunit alpha-1/2           Mustela putorius furo               87.9%   1.1e-87
+  48  Hemoglobin subunit alpha               Microtus pennsylvanicus             87.2%   1.4e-87
+  49  Hemoglobin subunit alpha               Lutra lutra                         87.2%   1.8e-87
+  50  Hemoglobin subunit alpha               Ceratotherium simum                 87.3%   2.0e-87
+  51  Hemoglobin subunit alpha-4             Bubalus bubalis                     88.0%   2.3e-87
+  52  Hemoglobin subunit alpha               Pteropus vampyrus                   86.5%   2.3e-87
+  53  Hemoglobin subunit alpha-1/2           Mustela putorius                    87.2%   3.6e-87
+  54  Hemoglobin subunit alpha               Equus caballus                      88.0%   3.7e-87
+  55  Hemoglobin subunit alpha               Mesocricetus auratus                86.5%   5.1e-87
+  56  Hemoglobin subunit alpha               Mus musculus                        85.9%   5.3e-87
+  57  Hemoglobin subunit alpha-1/2           Mustela lutreola                    86.5%   6.1e-87
+  58  Hemoglobin subunit alpha-2             Bubalus bubalis                     86.6%   8.2e-87
+  59  Hemoglobin subunit alpha               Bos taurus                          88.0%   9.3e-87
+  60  Hemoglobin subunit alpha-1             Tadarida brasiliensis               87.2%   9.5e-87
+  61  Hemoglobin subunit alpha               Chalinolobus morio                  87.9%   1.1e-86
+  62  Hemoglobin subunit alpha               Lynx lynx                           85.1%   1.3e-86
+  63  Hemoglobin subunit alpha               Equus przewalskii                   87.3%   1.4e-86
+  64  Hemoglobin subunit alpha-I/II          Bison bonasus                       88.0%   1.8e-86
+  65  Hemoglobin subunit alpha               Rhinoceros unicornis                87.2%   1.8e-86
+  66  Hemoglobin subunit alpha               Talpa europaea                      87.2%   2.0e-86
+  67  Hemoglobin subunit alpha               Ailuropoda melanoleuca              86.6%   2.1e-86
+  68  Hemoglobin subunit alpha-2             Equus quagga burchellii             86.6%   2.2e-86
+  69  Hemoglobin subunit alpha               Tamias striatus                     87.2%   2.4e-86
+  70  Hemoglobin subunit alpha               Felis catus                         85.1%   2.5e-86
+  71  Hemoglobin subunit alpha-1             Bubalus bubalis                     87.3%   2.5e-86
+  72  Hemoglobin subunit alpha               Pteropus poliocephalus              86.5%   3.8e-86
+  73  Hemoglobin subunit alpha               Phoca vitulina                      86.5%   4.2e-86
+  74  Hemoglobin subunit alpha-1/2           Tapirus terrestris                  85.8%   4.3e-86
+  75  Hemoglobin subunit alpha-2             Arctocephalus galapagoensis         85.9%   4.3e-86
+  76  Hemoglobin subunit alpha               Bos frontalis                       88.0%   5.0e-86
+  77  Hemoglobin subunit alpha-2             Bos grunniens                       87.9%   5.6e-86
+  78  Hemoglobin subunit alpha               Pteronura brasiliensis              87.2%   6.1e-86
+  79  Hemoglobin subunit alpha-1/2           Macroderma gigas                    87.2%   6.7e-86
+  80  Hemoglobin subunit alpha               Panthera onca                       83.8%   6.9e-86
+  81  Hemoglobin subunit alpha-1             Arctocephalus galapagoensis         85.2%   9.0e-86
+  82  Hemoglobin subunit alpha               Tursiops truncatus                  83.7%   9.5e-86
+  83  Hemoglobin subunit alpha-1/2           Oryctolagus cuniculus               82.4%   1.6e-85
+  84  Hemoglobin subunit alpha               Ondatra zibethicus                  84.4%   2.0e-85
+  85  Hemoglobin subunit alpha               Equus asinus                        85.9%   2.3e-85
+  86  Hemoglobin subunit alpha               Hippopotamus amphibius              87.2%   2.7e-85
+  87  Hemoglobin subunit alpha               Odobenus rosmarus divergens         85.8%   2.9e-85
+  88  Hemoglobin subunit alpha-3             Bubalus bubalis                     85.9%   3.1e-85
+  89  Hemoglobin subunit alpha               Peromyscus californicus             87.2%   3.3e-85
+  90  Hemoglobin subunit alpha               Panthera leo                        83.1%   3.4e-85
+  91  Hemoglobin subunit alpha               Pantholops hodgsonii                86.6%   4.3e-85
+  92  Hemoglobin subunit alpha-1             Capra hircus                        86.6%   4.3e-85
+  93  Hemoglobin subunit alpha-1             Bos grunniens                       87.2%   5.1e-85
+  94  Hemoglobin subunit alpha               Panthera pardus orientalis          83.7%   6.0e-85
+  95  Hemoglobin subunit alpha-1             Equus quagga burchellii             85.2%   7.0e-85
+  96  Hemoglobin subunit alpha-1             Hapalemur griseus                   85.1%   8.5e-85
+  97  Hemoglobin subunit alpha               Ursus maritimus                     84.5%   9.4e-85
+  98  Hemoglobin subunit alpha               Panthera pardus saxicolor           83.7%   9.6e-85
+  99  Hemoglobin subunit alpha               Ailurus fulgens                     85.9%   1.2e-84
+ 100  Hemoglobin subunit alpha-1/2           Equus hemionus kulan                85.2%   1.2e-84
+ 101  Hemoglobin subunit alpha               Marmota marmota marmota             90.8%   1.5e-84
+ 102  Hemoglobin subunit alpha-2             Capra hircus                        85.9%   2.2e-84
+ 103  Hemoglobin subunit alpha               Physeter macrocephalus              85.1%   2.6e-84
+ 104  Hemoglobin subunit alpha               Paguma larvata                      83.7%   2.8e-84
+ 105  Hemoglobin subunit alpha               Urocitellus parryii                 90.8%   4.1e-84
+ 106  Hemoglobin subunit alpha               Panthera tigris sumatrae            83.0%   4.2e-84
+ 107  Hemoglobin subunit alpha               Balaenoptera acutorostrata          83.1%   5.4e-84
+ 108  Hemoglobin subunit alpha               Nasua nasua                         83.7%   5.7e-84
+ 109  Hemoglobin subunit alpha               Alces alces alces                   85.2%   7.2e-84
+ 110  Hemoglobin subunit alpha               Tupaia glis                         80.9%   7.6e-84
+ 111  Hemoglobin subunit alpha-1/2           Leptonychotes weddellii             83.7%   1.0e-83
+ 112  Hemoglobin subunit alpha               Otospermophilus beecheyi            90.1%   1.2e-83
+ 113  Hemoglobin subunit alpha               Camelus bactrianus                  84.4%   1.3e-83
+ 114  Hemoglobin subunit alpha               Canis latrans                       83.1%   1.5e-83
+ 115  Hemoglobin subunit alpha               Mellivora capensis                  85.1%   1.6e-83
+ 116  Hemoglobin subunit alpha               Nannospalax ehrenbergi              83.7%   1.7e-83
+ 117  Hemoglobin subunit alpha               Martes foina                        85.1%   1.7e-83
+ 118  Hemoglobin subunit alpha               Tragelaphus strepsiceros            87.1%   1.9e-83
+ 119  Hemoglobin subunit alpha               Urocitellus townsendii              90.1%   2.3e-83
+ 120  Hemoglobin subunit alpha               Procyon lotor                       85.1%   2.3e-83
+ 121  Hemoglobin subunit alpha               Procavia capensis habessinica       84.5%   2.6e-83
+ 122  Hemoglobin subunit alpha               Trichechus inunguis                 80.9%   3.4e-83
+ 123  Hemoglobin subunit alpha               Canis lupus familiaris              83.7%   4.1e-83
+ 124  Hemoglobin subunit alpha               Spermophilus citellus               90.1%   4.1e-83
+ 125  Hemoglobin subunit alpha               Rangifer tarandus                   85.1%   4.3e-83
+ 126  Hemoglobin subunit alpha               Elephas maximus                     83.0%   5.2e-83
+ 127  Hemoglobin subunit alpha               Chrysocyon brachyurus               83.0%   1.5e-82
+ 128  Hemoglobin subunit alpha               Sus scrofa                          84.4%   1.8e-82
+ 129  Hemoglobin subunit alpha               Lama guanicoe                       83.0%   2.3e-82
+ 130  Hemoglobin subunit alpha               Vulpes vulpes                       83.0%   2.6e-82
+ 131  Hemoglobin subunit alpha               Tamiasciurus hudsonicus             85.1%   4.9e-82
+ 132  Hemoglobin subunit alpha               Vicugna vicugna                     83.0%   7.0e-82
+ 133  Hemoglobin subunit alpha               Blarina brevicauda                  84.4%   1.3e-81
+ 134  Hemoglobin subunit alpha               Cricetomys gambianus                82.4%   1.9e-81
+ 135  Hemoglobin subunit alpha               Lama glama                          82.3%   2.4e-81
+ 136  Hemoglobin subunit alpha               Loxodonta africana                  81.6%   2.9e-81
+ 137  Hemoglobin subunit alpha               Suncus murinus                      85.1%   5.3e-81
+ 138  Hemoglobin subunit alpha               Lyroderma lyra                      83.7%   1.5e-80
+ 139  Hemoglobin subunit alpha               Sciurus carolinensis                82.3%   4.6e-80
+ 140  Hemoglobin subunit alpha               Notamacropus eugenii                80.3%   9.1e-80
+ 141  Hemoglobin subunit alpha               Dasypus novemcinctus                82.3%   1.0e-79
+ 142  Hemoglobin subunit alpha               Macropus giganteus                  80.9%   2.9e-79
+ 143  Hemoglobin subunit alpha-1             Equus grevyi                        81.7%   3.5e-79
+ 144  Hemoglobin subunit alpha               Peromyscus crinitus                 83.0%   1.6e-78
+ 145  Hemoglobin subunit alpha               Bradypus tridactylus                80.9%   1.6e-77
+ 146  Hemoglobin subunit alpha               Proteles cristata                   85.8%   2.4e-76
+ 147  Hemoglobin subunit alpha               Cavia porcellus                     76.1%   5.1e-75
+ 148  Hemoglobin subunit alpha               Crocuta crocuta                     84.4%   9.5e-75
+ 149  Hemoglobin subunit alpha               Echinops telfairi                   77.3%   1.2e-74
+ 150  Hemoglobin subunit alpha               Dasyurus viverrinus                 81.0%   8.1e-74
+ 151  Hemoglobin subunit alpha-1/2           Odocoileus virginianus virginianus  77.3%   2.8e-73
+ 152  Hemoglobin subunit alpha               Ornithorhynchus anatinus            72.3%   7.8e-73
+ 153  Hemoglobin subunit alpha-A             Streptopelia orientalis             70.9%   1.6e-72
+ 154  Hemoglobin subunit alpha-1             Tachyglossus aculeatus aculeatus    73.8%   4.2e-72
+ 155  Hemoglobin subunit alpha-A             Mareca penelope                     71.8%   8.5e-72
+ 156  Hemoglobin subunit alpha-A             Anas platyrhynchos                  71.8%   1.3e-71
+ 157  Hemoglobin subunit alpha-A             Anas platyrhynchos platyrhynchos    71.1%   1.5e-71
+ 158  Hemoglobin subunit alpha-A             Cairina moschata                    70.4%   4.2e-71
+ 159  Hemoglobin subunit alpha-A             Anser anser anser                   71.1%   4.4e-71
+ 160  Hemoglobin subunit alpha-A             Columba livia                       69.0%   7.8e-71
+ 161  Hemoglobin subunit alpha               Erinaceus europaeus                 81.6%   7.8e-71
+ 162  Hemoglobin subunit alpha-A             Branta canadensis                   70.9%   2.0e-70
+ 163  Hemoglobin subunit alpha-A             Phasianus colchicus colchicus       70.9%   2.3e-70
+ 164  Hemoglobin subunit alpha               Monodelphis domestica               72.5%   2.5e-70
+ 165  Hemoglobin subunit alpha               Didelphis virginiana                71.6%   4.3e-70
+ 166  Hemoglobin subunit alpha-A             Aythya fuligula                     69.0%   5.2e-70
+ 167  Hemoglobin subunit alpha-A             Coturnix japonica                   70.4%   6.4e-70
+ 168  Hemoglobin subunit alpha-A             Meleagris gallopavo                 70.4%   7.9e-70
+ 169  Hemoglobin subunit alpha-A             Francolinus pondicerianus           70.2%   1.0e-69
+ 170  Hemoglobin subunit alpha-1/2           Rattus norvegicus                   78.2%   1.2e-69
+ 171  Hemoglobin subunit alpha-A             Gallus gallus                       70.4%   3.0e-69
+ 172  Hemoglobin subunit alpha-A             Cygnus olor                         69.5%   3.2e-69
+ 173  Hemoglobin subunit alpha-2             Tachyglossus aculeatus aculeatus    70.9%   4.5e-69
+ 174  Hemoglobin subunit alpha-A             Chroicocephalus ridibundus          70.2%   7.4e-69
+ 175  Hemoglobin subunit alpha-A             Sturnus vulgaris                    70.9%   7.6e-69
+ 176  Hemoglobin subunit alpha-A             Anseranas semipalmata               69.7%   7.8e-69
+ 177  Hemoglobin subunit alpha-A             Anser indicus                       69.0%   2.0e-68
+ 178  Hemoglobin subunit alpha-1             Stercorarius maccormicki            69.5%   2.9e-68
+ 179  Hemoglobin subunit alpha-A             Struthio camelus                    68.8%   3.2e-68
+ 180  Hemoglobin subunit alpha               Alligator mississippiensis          66.9%   3.4e-68
+ 181  Hemoglobin subunit alpha-A             Chloephaga melanoptera              68.8%   4.4e-68
+ 182  Hemoglobin subunit alpha               Crocodylus niloticus                68.8%   7.3e-68
+ 183  Hemoglobin subunit alpha               Crocodylus siamensis                68.8%   7.8e-68
+ 184  Hemoglobin subunit alpha-A             Vultur gryphus                      67.4%   1.3e-67
+ 185  Hemoglobin subunit alpha-A             Passer montanus                     69.5%   1.6e-67
+ 186  Hemoglobin subunit alpha-A             Astur gentilis                      69.0%   1.7e-67
+ 187  Hemoglobin subunit alpha-A             Ara ararauna                        69.0%   2.5e-67
+ 188  Hemoglobin subunit alpha-A             Sphenodon punctatus                 69.5%   2.8e-67
+ 189  Hemoglobin subunit alpha               Caiman crocodilus                   67.4%   4.2e-67
+ 190  Hemoglobin subunit alpha               Aptenodytes forsteri                67.6%   5.1e-67
+ 191  Hemoglobin subunit alpha-A             Aquila chrysaetos                   69.0%   5.2e-67
+ 192  Hemoglobin subunit alpha               Eudyptes chrysocome                 68.8%   7.4e-67
+ 193  Hemoglobin subunit alpha-A             Chrysemys picta bellii              67.4%   8.2e-67
+ 194  Hemoglobin subunit alpha-A             Ciconia ciconia                     69.0%   9.1e-67
+ 195  Hemoglobin subunit alpha-A             Aegypius monachus                   67.6%   1.9e-66
+ 196  Hemoglobin subunit alpha-A             Eudynamys scolopaceus               67.4%   4.4e-66
+ 197  Hemoglobin subunit alpha               Paleosuchus palpebrosus             67.4%   7.3e-66
+ 198  Hemoglobin subunit alpha-A             Caretta caretta                     68.1%   1.1e-65
+ 199  Hemoglobin subunit alpha-A             Phoenicopterus ruber                68.8%   4.3e-65
+ 200  Hemoglobin subunit alpha-A             Trigonoceps occipitalis             66.7%   6.5e-65
+ 201  Hemoglobin subunit alpha-A             Apus apus                           68.3%   7.4e-65
+ 202  Hemoglobin subunit alpha               Psittacula krameri                  66.0%   9.9e-65
+ 203  Hemoglobin subunit alpha-A/A'          Gyps rueppelli                      67.4%   1.1e-64
+ 204  Hemoglobin subunit alpha-A             Phalacrocorax carbo                 67.4%   1.4e-64
+ 205  Hemoglobin subunit alpha-A             Chelonoidis niger                   64.1%   2.6e-64
+ 206  Hemoglobin subunit alpha-A             Rhea americana                      66.7%   1.2e-63
+ 207  Hemoglobin subunit alpha-A             Turdus merula                       70.9%   2.4e-63
+ 208  Hemoglobin A subunit alpha-1           Aldabrachelys gigantea              64.1%   3.4e-63
+ 209  Hemoglobin A subunit alpha-2           Aldabrachelys gigantea              62.7%   5.2e-62
+ 210  Hemoglobin subunit alpha-D             Rhea americana                      60.3%   4.2e-61
+ 211  Hemoglobin subunit alpha-D             Meleagris gallopavo                 61.7%   1.8e-60
+ 212  Hemoglobin subunit alpha-5             Xenopus laevis                      63.4%   2.3e-60
+ 213  Hemoglobin subunit alpha-D             Astur gentilis                      60.3%   3.1e-60
+ 214  Hemoglobin subunit alpha-D             Aegypius monachus                   61.0%   3.6e-60
+ 215  Hemoglobin subunit pi                  Cairina moschata                    59.9%   3.8e-60
+ 216  Hemoglobin subunit alpha-D             Struthio camelus                    59.6%   1.0e-59
+ 217  Hemoglobin subunit alpha-D             Phasianus colchicus colchicus       59.6%   1.2e-59
+ 218  Hemoglobin subunit alpha-D/D'          Gyps rueppelli                      59.6%   1.2e-59
+ 219  Hemoglobin subunit alpha-D             Gallus gallus                       59.6%   3.9e-59
+ 220  Hemoglobin subunit pi                  Gallus gallus                       57.7%   4.1e-59
+ 221  Hemoglobin subunit theta-1             Homo sapiens                        62.0%   6.2e-59
+ 222  Hemoglobin subunit theta-1             Pongo pygmaeus                      62.0%   6.8e-59
+ 223  Hemoglobin subunit alpha-2             Stercorarius maccormicki            58.9%   2.1e-58
+ 224  Hemoglobin subunit alpha-D             Chrysemys picta bellii              61.0%   3.7e-58
+ 225  Hemoglobin subunit alpha-D             Passer montanus                     56.7%   4.9e-58
+ 226  Hemoglobin subunit alpha-D             Sturnus vulgaris                    58.2%   9.0e-58
+ 227  Hemoglobin subunit alpha-D             Cairina moschata                    58.9%   9.8e-58
+ 228  Hemoglobin subunit alpha-D             Chelonoidis niger                   59.6%   1.1e-57
+ 229  Hemoglobin subunit alpha-D             Anas platyrhynchos                  58.2%   1.7e-57
+ 230  Hemoglobin subunit alpha-3             Xenopus laevis                      62.7%   1.9e-57
+ 231  Hemoglobin D subunit alpha             Aldabrachelys gigantea              58.9%   2.0e-57
+ 232  Hemoglobin subunit alpha-4             Xenopus laevis                      60.6%   2.9e-57
+ 233  Hemoglobin subunit alpha-D             Coturnix japonica                   57.4%   3.3e-57
+ 234  Hemoglobin subunit alpha-D             Phrynops hilarii                    61.0%   3.8e-57
+ 235  Hemoglobin subunit zeta                Equus caballus                      59.2%   1.1e-56
+ 236  Hemoglobin subunit zeta                Homo sapiens                        59.9%   1.2e-56
+ 237  Hemoglobin subunit alpha               Vipera aspis                        64.5%   1.4e-56
+ 238  Hemoglobin subunit alpha-D             Aythya fuligula                     58.2%   1.7e-56
+ 239  Hemoglobin subunit alpha-D             Branta canadensis                   58.2%   1.8e-56
+ 240  Hemoglobin subunit alpha-D             Chelonoidis carbonarius             58.2%   5.3e-56
+ 241  Hemoglobin subunit alpha-D             Chloephaga melanoptera              57.4%   7.9e-56
+ 242  Hemoglobin subunit alpha-1             Naja naja                           61.7%   1.4e-55
+ 243  Hemoglobin subunit zeta                Mus musculus                        54.9%   1.6e-55
+ 244  Hemoglobin subunit alpha-D             Anser indicus                       57.4%   2.3e-55
+ 245  Hemoglobin subunit zeta                Pan troglodytes                     59.2%   2.9e-55
+ 246  Hemoglobin subunit theta-1             Equus caballus                      59.2%   3.7e-55
+ 247  Hemoglobin subunit alpha-3             Xenopus tropicalis                  59.2%   5.6e-55
+ 248  Hemoglobin subunit alpha-D             Anser anser anser                   57.4%   7.7e-55
+ 249  Hemoglobin subunit alpha-D             Apus apus                           55.3%   8.8e-55
+ 250  Hemoglobin subunit alpha-A             Drymarchon melanurus erebennus      61.0%   9.6e-55
+ 251  Hemoglobin subunit alpha-D             Turdus merula                       56.7%   2.0e-54
+ 252  Hemoglobin larval subunit alpha        Pleurodeles waltl                   59.9%   3.1e-54
+ 253  Hemoglobin subunit zeta                Capra hircus                        56.3%   1.0e-53
+ 254  Hemoglobin subunit alpha-D             Sphenodon punctatus                 55.3%   1.3e-53
+ 255  Hemoglobin subunit alpha-2             Xenopus laevis                      57.7%   3.7e-53
+ 256  Hemoglobin subunit alpha               Xenopus tropicalis                  57.7%   5.6e-53
+ 257  Hemoglobin subunit zeta                Sus scrofa                          56.4%   6.1e-53
+ 258  Hemoglobin subunit alpha-2             Xenopus borealis                    56.3%   8.0e-53
+ 259  Hemoglobin subunit alpha-D             Phalacrocorax carbo                 56.8%   1.3e-52
+ 260  Hemoglobin subunit alpha-1             Xenopus borealis                    57.0%   1.6e-52
+ 261  Hemoglobin subunit alpha-1             Xenopus laevis                      56.3%   1.8e-52
+ 262  Hemoglobin subunit alpha-1             Iguana iguana                       56.7%   2.0e-52
+ 263  Hemoglobin subunit alpha-D             Columba livia                       58.9%   4.7e-52
+ 264  Hemoglobin subunit alpha-3             Aquarana catesbeiana                57.1%   4.4e-51
+ 265  Hemoglobin subunit alpha               Microcephalophis gracilis           58.9%   5.5e-51
+ 266  Hemoglobin subunit alpha-2             Varanus albigularis                 57.4%   5.9e-50
+ 267  Hemoglobin subunit alpha               Thunnus thynnus                     55.3%   1.0e-48
+ 268  Hemoglobin subunit alpha-2             Triturus cristatus                  56.7%   1.3e-48
+ 269  Hemoglobin subunit alpha-1             Triturus cristatus                  57.7%   3.9e-48
+ 270  Hemoglobin subunit alpha               Carassius auratus                   53.2%   6.6e-48
+ 271  Hemoglobin subunit alpha               Electrophorus electricus            52.5%   7.6e-48
+ 272  Hemoglobin subunit alpha-1             Oncorhynchus mykiss                 56.6%   1.3e-47
+ 273  Hemoglobin subunit alpha-1             Cottoperca gobio                    51.7%   1.6e-47
+ 274  Hemoglobin subunit alpha-1             Pleurodeles waltl                   56.3%   1.8e-47
+ 275  Hemoglobin subunit alpha               Danio rerio                         53.1%   2.1e-47
+ 276  Hemoglobin cathodic subunit alpha      Gymnothorax unicolor                53.5%   6.6e-47
+ 277  Hemoglobin subunit alpha-C             Aquarana catesbeiana                54.9%   1.4e-46
+ 278  Hemoglobin subunit alpha               Salmo salar                         57.3%   1.5e-46
+ 279  Hemoglobin subunit alpha-1             Notothenia angustata                50.4%   2.4e-46
+ 280  Hemoglobin subunit alpha               Taricha granulosa                   56.3%   5.1e-46
+ 281  Hemoglobin subunit alpha               Pseudaphritis urvillii              51.1%   5.3e-46
+ 282  Hemoglobin subunit alpha               Trematomus bernacchii               49.6%   7.7e-46
+ 283  Hemoglobin subunit alpha               Pogonophryne scotti                 49.7%   9.5e-46
+ 284  Hemoglobin subunit alpha-4             Oncorhynchus mykiss                 50.4%   1.3e-45
+ 285  Hemoglobin subunit alpha               Artedidraco orianae                 49.7%   1.4e-45
+ 286  Hemoglobin subunit alpha-2             Anarhichas minor                    51.7%   2.5e-45
+ 287  Hemoglobin subunit alpha               Lycodes reticulatus                 51.8%   5.5e-45
+ 288  Hemoglobin cathodic subunit alpha      Conger conger                       55.6%   5.8e-45
+ 289  Hemoglobin subunit alpha-1             Trematomus newnesi                  48.2%   7.9e-45
+ 290  Hemoglobin subunit alpha-2             Telmatobius peruvianus              54.4%   8.5e-45
+ 291  Hemoglobin cathodic subunit alpha      Hoplosternum littorale              52.5%   1.3e-44
+ 292  Hemoglobin subunit alpha-1             Liparis tunicatus                   51.0%   1.4e-44
+ 293  Hemoglobin subunit alpha               Pagothenia borchgrevinki            48.9%   1.4e-44
+ 294  Hemoglobin subunit alpha-D             Erythrolamprus miliaris             49.6%   1.6e-44
+ 295  Hemoglobin subunit alpha 1             Eleginops maclovinus                51.1%   2.1e-44
+ 296  Hemoglobin subunit alpha-1             Anarhichas minor                    50.3%   3.8e-44
+ 297  Hemoglobin subunit alpha-A             Seriola quinqueradiata              49.0%   5.5e-44
+ 298  Hemoglobin subunit alpha-1             Gobionotothen gibberifrons          48.2%   6.1e-44
+ 299  Hemoglobin subunit alpha-D             Drymarchon melanurus erebennus      49.6%   8.9e-44
+ 300  Hemoglobin subunit alpha-B             Aquarana catesbeiana                50.7%   1.1e-43
+ 301  Hemoglobin subunit alpha-2             Cottoperca gobio                    51.0%   1.1e-43
+ 302  Hemoglobin subunit alpha               Chelidonichthys kumu                50.4%   1.3e-43
+ 303  Hemoglobin subunit alpha               Cyprinus carpio                     49.7%   1.3e-43
+ 304  Hemoglobin subunit alpha               Pantosteus clarkii                  52.8%   1.7e-43
+ 305  Hemoglobin subunit alpha               Cygnodraco mawsoni                  48.2%   1.8e-43
+ 306  Hemoglobin cathodic subunit alpha      Anguilla anguilla                   49.7%   3.0e-43
+ 307  Hemoglobin subunit alpha               Leiostomus xanthurus                47.9%   5.3e-43
+ 308  Hemoglobin subunit alpha-2             Pleurodeles waltl                   55.6%   9.3e-43
+ 309  Hemoglobin subunit alpha-1             Notothenia neglecta                 48.2%   9.9e-43
+ 310  Hemoglobin subunit alpha-B             Seriola quinqueradiata              48.6%   1.1e-42
+ 311  Hemoglobin cathodic subunit alpha      Ophisurus serpens                   53.2%   1.4e-42
+ 312  Hemoglobin subunit alpha               Dissostichus eleginoides            50.4%   2.5e-42
+ 313  Hemoglobin subunit alpha-2             Gobionotothen gibberifrons          48.9%   2.8e-42
+ 314  Hemoglobin subunit alpha-2             Trematomus newnesi                  48.9%   4.2e-42
+ 315  Hemoglobin anodic subunit alpha        Gymnothorax unicolor                46.8%   5.5e-42
+ 316  Hemoglobin subunit alpha               Ambystoma mexicanum                 52.9%   8.1e-42
+ 317  Hemoglobin subunit alpha-1             Boreogadus saida                    48.3%   1.2e-41
+ 318  Hemoglobin subunit alpha               Latimeria chalumnae                 51.1%   1.8e-41
+ 319  Hemoglobin subunit alpha               Gymnodraco acuticeps                46.8%   4.9e-41
+ 320  Hemoglobin subunit alpha-2             Arctogadus glacialis                47.6%   6.6e-41
+ 321  Hemoglobin embryonic subunit alpha     Oryzias latipes                     51.8%   9.1e-41
+ 322  Hemoglobin subunit mu                  Homo sapiens                        45.4%   1.5e-40
+ 323  Hemoglobin subunit alpha-1             Arctogadus glacialis                49.0%   2.2e-40
+ 324  Hemoglobin subunit alpha-2             Boreogadus saida                    47.6%   8.2e-40
+ 325  Hemoglobin subunit alpha-2             Notothenia angustata                48.2%   1.6e-39
+ 326  Hemoglobin subunit alpha-1             Gadus morhua                        47.6%   1.2e-38
+ 327  Hemoglobin subunit theta-1             Papio anubis                        63.6%   2.3e-38
+ 328  Hemoglobin anodic subunit alpha        Anguilla anguilla                   44.8%   2.8e-38
+ 329  Hemoglobin subunit alpha-2             Gadus morhua                        47.6%   8.6e-38
+ 330  Hemoglobin subunit alpha               Squalus acanthias                   50.0%   8.2e-37
+ 331  Hemoglobin subunit mu                  Bos taurus                          41.8%   1.0e-36
+ 332  Hemoglobin subunit beta                Spermophilus citellus               44.1%   1.3e-35
+ 333  Hemoglobin subunit beta-S/F            Urocitellus townsendii              42.8%   1.0e-34
+ 334  Hemoglobin subunit beta                Marmota marmota marmota             42.8%   3.4e-34
+ 335  Hemoglobin subunit alpha               Lepidosiren paradoxa                43.1%   3.9e-34
+ 336  Hemoglobin subunit alpha               Bathyraja eatonii                   46.9%   9.1e-34
+ 337  Hemoglobin subunit beta-C              Capra hircus                        43.3%   2.9e-33
+ 338  Hemoglobin subunit delta               Pan troglodytes                     44.1%   6.0e-33
+ 339  Hemoglobin subunit beta                Chlorocebus aethiops                44.1%   6.7e-33
+ 340  Hemoglobin subunit alpha-1             Torpedo marmorata                   45.8%   8.0e-33
+ 341  Hemoglobin subunit delta               Ateles geoffroyi                    43.4%   8.1e-33
+ 342  Hemoglobin subunit beta-2              Rattus norvegicus                   43.4%   9.6e-33
+ 343  Hemoglobin subunit beta                Gorilla gorilla gorilla             44.1%   1.1e-32
+ 344  Hemoglobin subunit beta                Hylobates lar                       43.4%   1.3e-32
+ 345  Hemoglobin subunit alpha               Heterodontus portusjacksoni         46.1%   1.6e-32
+ 346  Hemoglobin subunit beta                Piliocolobus badius                 44.1%   1.6e-32
+ 347  Hemoglobin subunit beta                Colobus polykomos                   44.1%   1.7e-32
+ 348  Hemoglobin subunit beta-1              Mus musculus                        42.8%   1.8e-32
+ 349  Hemoglobin subunit delta               Homo sapiens                        43.4%   2.0e-32
+ 350  Hemoglobin subunit beta                Semnopithecus entellus              43.4%   2.2e-32
+ 351  Hemoglobin subunit beta                Homo sapiens                        43.4%   2.2e-32
+ 352  Hemoglobin subunit beta                Rousettus aegyptiacus               44.1%   2.8e-32
+ 353  Hemoglobin subunit delta               Colobus polykomos                   44.1%   4.3e-32
+ 354  Hemoglobin subunit beta                Papio anubis                        43.4%   4.6e-32
+ 355  Hemoglobin subunit beta                Mandrillus sphinx                   43.4%   5.1e-32
+ 356  Hemoglobin subunit beta                Papio cynocephalus                  43.4%   5.2e-32
+ 357  Hemoglobin subunit beta                Macaca mulatta                      43.4%   5.6e-32
+ 358  Hemoglobin subunit gamma-1             Pan troglodytes                     41.4%   7.1e-32
+ 359  Hemoglobin subunit gamma-2             Pan troglodytes                     41.4%   8.0e-32
+ 360  Hemoglobin subunit beta                Cercocebus atys                     42.8%   8.1e-32
+ 361  Hemoglobin subunit beta                Cephalopachus bancanus              43.4%   9.5e-32
+ 362  Hemoglobin subunit beta                Sminthopsis crassicaudata           42.1%   9.6e-32
+ 363  Hemoglobin subunit beta                Talpa europaea                      42.8%   1.0e-31
+ 364  Hemoglobin subunit delta               Ateles fusciceps                    41.4%   1.2e-31
+ 365  Hemoglobin subunit alpha               Mustelus griseus                    40.1%   1.3e-31
+ 366  Hemoglobin subunit beta                Macaca fuscata fuscata              42.8%   1.4e-31
+ 367  Hemoglobin subunit gamma-1             Pan paniscus                        40.7%   1.4e-31
+ 368  Hemoglobin subunit beta                Mesocricetus auratus                43.4%   1.9e-31
+ 369  Hemoglobin subunit beta                Lyroderma lyra                      42.1%   2.0e-31
+ 370  Hemoglobin subunit beta                Theropithecus gelada                42.8%   2.1e-31
+ 371  Hemoglobin subunit gamma-1             Gorilla gorilla gorilla             40.7%   2.1e-31
+ 372  Hemoglobin subunit beta                Ondatra zibethicus                  42.1%   2.3e-31
+ 373  Hemoglobin subunit gamma-2             Hylobates lar                       40.7%   2.7e-31
+ 374  Hemoglobin subunit beta                Tamiasciurus hudsonicus             43.4%   2.8e-31
+ 375  Hemoglobin subunit gamma               Macaca mulatta                      40.7%   2.8e-31
+ 376  Hemoglobin subunit gamma-1             Homo sapiens                        41.4%   2.8e-31
+ 377  Hemoglobin subunit beta                Leontocebus fuscicollis             42.1%   2.9e-31
+ 378  Hemoglobin subunit beta                Pteropus vampyrus                   42.8%   3.0e-31
+ 379  Hemoglobin subunit beta-1/2            Oryctolagus cuniculus               42.1%   3.3e-31
+ 380  Hemoglobin subunit alpha-2             Torpedo marmorata                   45.1%   3.9e-31
+ 381  Hemoglobin subunit beta                Nannospalax ehrenbergi              43.4%   3.9e-31
+ 382  Hemoglobin subunit beta                Carlito syrichta                    42.8%   4.2e-31
+ 383  Hemoglobin subunit gamma-1             Hylobates lar                       40.7%   4.3e-31
+ 384  Hemoglobin subunit beta-1/2            Otolemur crassicaudatus             42.1%   5.1e-31
+ 385  Hemoglobin subunit delta               Loxodonta africana                  41.4%   5.9e-31
+ 386  Hemoglobin subunit beta                Paguma larvata                      42.1%   6.1e-31
+ 387  Hemoglobin subunit epsilon             Oryctolagus cuniculus               40.7%   6.3e-31
+ 388  Hemoglobin subunit beta                Elephas maximus                     41.4%   6.4e-31
+ 389  Hemoglobin subunit delta               Elephas maximus                     41.4%   6.5e-31
+ 390  Hemoglobin subunit delta               Trichechus manatus                  41.4%   6.5e-31
+ 391  Hemoglobin subunit beta                Loxodonta africana                  41.4%   6.5e-31
+ 392  Hemoglobin subunit beta                Pteropus poliocephalus              42.1%   6.8e-31
+ 393  Hemoglobin subunit beta                Lepus europaeus                     42.1%   7.1e-31
+ 394  Hemoglobin subunit beta                Trichechus inunguis                 41.4%   7.6e-31
+ 395  Hemoglobin subunit beta                Sciurus carolinensis                42.1%   7.6e-31
+ 396  Hemoglobin subunit delta               Aotus trivirgatus                   40.7%   7.7e-31
+ 397  Hemoglobin subunit gamma-2             Pongo pygmaeus                      40.7%   8.1e-31
+ 398  Hemoglobin subunit epsilon-M           Didelphis virginiana                40.0%   8.3e-31
+ 399  Hemoglobin subunit beta                Mesocricetus brandti                43.4%   9.1e-31
+ 400  Hemoglobin subunit gamma-1             Pongo pygmaeus                      40.0%   1.0e-30
+ 401  Hemoglobin subunit beta                Peromyscus crinitus                 43.4%   1.0e-30
+ 402  Hemoglobin subunit beta                Microtus pennsylvanicus             43.4%   1.1e-30
+ 403  Hemoglobin subunit beta-1              Rattus norvegicus                   41.4%   1.1e-30
+ 404  Hemoglobin subunit beta                Antrozous pallidus                  40.7%   1.3e-30
+ 405  Hemoglobin subunit beta                Lynx lynx                           40.7%   1.3e-30
+ 406  Hemoglobin subunit beta                Cheracebus torquatus                42.8%   1.7e-30
+ 407  Hemoglobin subunit delta               Leontocebus nigricollis             40.7%   1.9e-30
+ 408  Hemoglobin subunit epsilon             Eulemur fulvus fulvus               40.7%   2.0e-30
+ 409  Hemoglobin subunit beta                Cebus albifrons                     42.8%   2.0e-30
+ 410  Hemoglobin subunit beta                Myotis velifer                      40.0%   2.0e-30
+ 411  Hemoglobin subunit delta               Saimiri sciureus                    40.7%   2.1e-30
+ 412  Hemoglobin subunit beta                Alouatta belzebul                   42.8%   2.1e-30
+ 413  Hemoglobin subunit gamma               Macaca nemestrina                   40.0%   2.2e-30
+ 414  Hemoglobin subunit beta                Ateles paniscus                     41.4%   2.2e-30
+ 415  Hemoglobin subunit beta                Vulpes vulpes                       41.4%   2.2e-30
+ 416  Hemoglobin subunit beta                Peromyscus californicus             43.4%   2.3e-30
+ 417  Hemoglobin subunit beta                Crocuta crocuta                     41.4%   2.3e-30
+ 418  Hemoglobin subunit beta                Pithecia pithecia                   42.8%   2.4e-30
+ 419  Hemoglobin subunit epsilon             Propithecus verreauxi               40.0%   2.5e-30
+ 420  Hemoglobin subunit gamma               Otolemur crassicaudatus             40.7%   2.6e-30
+ 421  Hemoglobin subunit beta                Proteles cristata                   41.4%   2.6e-30
+ 422  Hemoglobin subunit beta                Panthera pardus orientalis          40.7%   2.9e-30
+ 423  Hemoglobin subunit beta                Aotus trivirgatus                   42.8%   3.0e-30
+ 424  Hemoglobin subunit epsilon             Daubentonia madagascariensis        40.0%   3.2e-30
+ 425  Hemoglobin subunit delta               Saguinus mystax                     40.7%   3.2e-30
+ 426  Hemoglobin subunit epsilon             Bradypus tridactylus                40.7%   3.9e-30
+ 427  Hemoglobin subunit beta                Macroderma gigas                    40.7%   3.9e-30
+ 428  Hemoglobin subunit beta                Mustela lutreola                    42.1%   4.0e-30
+ 429  Hemoglobin subunit beta                Cavia porcellus                     41.4%   4.0e-30
+ 430  Hemoglobin subunit beta                Leontocebus nigricollis             42.1%   4.0e-30
+ 431  Hemoglobin subunit epsilon             Cheirogaleus medius                 40.7%   4.1e-30
+ 432  Hemoglobin subunit beta                Rhinolophus ferrumequinum           40.7%   4.1e-30
+ 433  Hemoglobin subunit beta                Lagothrix lagotricha                42.8%   4.3e-30
+ 434  Hemoglobin subunit beta                Phoca vitulina                      41.4%   4.6e-30
+ 435  Hemoglobin subunit beta                Saguinus mystax                     42.1%   5.2e-30
+ 436  Hemoglobin subunit gamma               Cephalopachus bancanus              40.7%   5.6e-30
+ 437  Hemoglobin subunit beta                Meles meles                         41.4%   5.7e-30
+ 438  Hemoglobin subunit epsilon-Y2          Mus musculus                        40.7%   6.4e-30
+ 439  Hemoglobin subunit beta-1              Muraena helena                      40.3%   6.8e-30
+ 440  Hemoglobin subunit beta-2              Mus musculus                        41.4%   7.4e-30
+ 441  Hemoglobin subunit beta                Cebus capucinus                     42.1%   7.5e-30
+ 442  Hemoglobin subunit epsilon             Sminthopsis crassicaudata           40.0%   7.6e-30
+ 443  Hemoglobin subunit beta                Bradypus tridactylus                42.8%   1.0e-29
+ 444  Hemoglobin subunit beta                Ateles geoffroyi                    42.1%   1.0e-29
+ 445  Hemoglobin cathodic subunit beta       Anguilla anguilla                   40.3%   1.2e-29
+ 446  Hemoglobin subunit epsilon             Otolemur crassicaudatus             40.7%   1.2e-29
+ 447  Hemoglobin subunit beta                Balaenoptera acutorostrata          40.7%   1.2e-29
+ 448  Hemoglobin subunit beta                Anas platyrhynchos platyrhynchos    40.4%   1.4e-29
+ 449  Hemoglobin subunit beta                Mellivora capensis                  41.4%   1.4e-29
+ 450  Hemoglobin subunit epsilon             Microcebus murinus                  40.7%   1.6e-29
+ 451  Hemoglobin subunit gamma               Cheirogaleus medius                 41.8%   1.6e-29
+ 452  Hemoglobin subunit beta                Odobenus rosmarus divergens         41.4%   1.6e-29
+ 453  Hemoglobin subunit beta                Mico argentatus                     42.1%   1.6e-29
+ 454  Hemoglobin subunit beta                Saimiri sciureus                    42.1%   1.6e-29
+ 455  Hemoglobin subunit beta                Pteronura brasiliensis              41.4%   1.6e-29
+ 456  Hemoglobin subunit beta                Echinops telfairi                   41.4%   1.7e-29
+ 457  Hemoglobin subunit beta                Callithrix jacchus                  42.1%   1.8e-29
+ 458  Hemoglobin subunit beta                Callimico goeldii                   41.4%   1.9e-29
+ 459  Hemoglobin subunit beta                Ctenodactylus gundi                 40.0%   1.9e-29
+ 460  Hemoglobin subunit beta                Erinaceus europaeus                 39.3%   2.2e-29
+ 461  Hemoglobin subunit beta-2              Panthera leo                        40.7%   2.4e-29
+ 462  Hemoglobin subunit beta                Taphozous georgianus                40.7%   2.5e-29
+ 463  Hemoglobin subunit beta                Canis lupus familiaris              40.7%   2.5e-29
+ 464  Hemoglobin subunit beta-A/B            Felis catus                         40.0%   2.6e-29
+ 465  Hemoglobin subunit beta                Procyon lotor                       40.7%   2.8e-29
+ 466  Hemoglobin subunit epsilon             Carlito syrichta                    38.6%   2.9e-29
+ 467  Hemoglobin subunit epsilon-1           Capra hircus                        39.3%   2.9e-29
+ 468  Hemoglobin subunit beta                Bos frontalis                       44.5%   3.0e-29
+ 469  Hemoglobin subunit epsilon             Sus scrofa                          37.9%   3.2e-29
+ 470  Hemoglobin subunit beta                Sapajus apella                      41.4%   3.3e-29
+ 471  Hemoglobin subunit beta                Macrotus californicus               44.1%   3.3e-29
+ 472  Hemoglobin cathodic subunit beta       Gymnothorax unicolor                41.0%   3.6e-29
+ 473  Hemoglobin subunit theta               Sus scrofa                          37.9%   3.6e-29
+ 474  Hemoglobin subunit delta               Dugong dugon                        42.6%   3.8e-29
+ 475  Hemoglobin subunit beta                Coturnix japonica                   40.3%   4.0e-29
+ 476  Hemoglobin subunit beta                Bison bonasus                       43.8%   4.2e-29
+ 477  Hemoglobin subunit beta                Aotus azarai                        42.1%   4.3e-29
+ 478  Hemoglobin subunit beta                Lutra lutra                         40.7%   4.4e-29
+ 479  Hemoglobin subunit beta-1              Panthera tigris sumatrae            40.0%   4.7e-29
+ 480  Hemoglobin subunit gamma               Eulemur fulvus fulvus               40.0%   4.8e-29
+ 481  Hemoglobin subunit beta                Otospermophilus beecheyi            44.1%   4.8e-29
+ 482  Hemoglobin subunit beta-2              Panthera pardus saxicolor           40.0%   4.8e-29
+ 483  Hemoglobin subunit beta-1              Panthera leo                        40.0%   4.9e-29
+ 484  Hemoglobin subunit beta                Ursus maritimus                     40.7%   5.7e-29
+ 485  Hemoglobin subunit beta                Leptonychotes weddellii             40.7%   7.0e-29
+ 486  Hemoglobin subunit beta                Gallus gallus                       40.4%   7.8e-29
+ 487  Hemoglobin subunit beta                Vultur gryphus                      39.6%   7.9e-29
+ 488  Hemoglobin subunit beta                Struthio camelus                    39.6%   8.1e-29
+ 489  Hemoglobin subunit beta-1              Iguana iguana                       38.3%   8.2e-29
+ 490  Hemoglobin subunit beta-2              Panthera onca                       40.0%   8.5e-29
+ 491  Hemoglobin subunit beta                Sus scrofa                          39.3%   9.1e-29
+ 492  Hemoglobin subunit beta                Scapanus orarius                    40.0%   1.0e-28
+ 493  Hemoglobin larval subunit beta-1       Xenopus laevis                      42.1%   1.2e-28
+ 494  Hemoglobin subunit beta                Anser anser anser                   39.6%   1.2e-28
+ 495  Hemoglobin subunit beta                Hippopotamus amphibius              40.0%   1.2e-28
+ 496  Hemoglobin subunit beta                Aythya fuligula                     40.4%   1.3e-28
+ 497  Hemoglobin subunit beta                Varecia variegata                   38.6%   1.3e-28
+ 498  Hemoglobin subunit beta-A              Capra hircus                        43.8%   1.4e-28
+ 499  Hemoglobin subunit beta                Francolinus pondicerianus           40.4%   1.5e-28
+ 500  Hemoglobin subunit rho                 Gallus gallus                       38.9%   1.6e-28
+ 501  Hemoglobin subunit beta                Phasianus colchicus colchicus       39.6%   1.8e-28
+ 502  Hemoglobin subunit beta                Ovis aries                          43.8%   2.0e-28
+ 503  Hemoglobin subunit epsilon             Ateles belzebuth                    37.2%   2.1e-28
+ 504  Hemoglobin subunit gamma               Oryctolagus cuniculus               40.7%   2.1e-28
+ 505  Hemoglobin subunit beta                Psittacula krameri                  39.6%   2.1e-28
+ 506  Hemoglobin subunit beta                Anser indicus                       39.6%   2.2e-28
+ 507  Hemoglobin subunit beta                Nasua nasua                         40.0%   2.4e-28
+ 508  Hemoglobin subunit gamma               Elephas maximus                     38.6%   2.6e-28
+ 509  Hemoglobin subunit epsilon-4           Bos taurus                          36.6%   2.6e-28
+ 510  Hemoglobin subunit beta                Stercorarius maccormicki            39.6%   2.6e-28
+ 511  Hemoglobin subunit beta                Sturnus vulgaris                    41.1%   2.8e-28
+ 512  Hemoglobin subunit gamma               Loxodonta africana                  38.6%   3.0e-28
+ 513  Hemoglobin subunit beta-C              Ovis aries musimon                  44.0%   3.2e-28
+ 514  Hemoglobin subunit beta-C              Ovis aries                          44.0%   3.5e-28
+ 515  Hemoglobin subunit epsilon             Callithrix jacchus                  37.2%   3.7e-28
+ 516  Hemoglobin subunit epsilon             Saguinus midas                      37.2%   4.0e-28
+ 517  Hemoglobin subunit beta                Ara ararauna                        39.7%   4.2e-28
+ 518  Hemoglobin subunit beta                Mustela putorius furo               40.7%   4.9e-28
+ 519  Hemoglobin subunit beta                Eudyptes chrysocome                 38.2%   5.4e-28
+ 520  Hemoglobin subunit beta                Streptopelia orientalis             39.6%   5.5e-28
+ 521  Hemoglobin subunit beta                Ailurus fulgens                     40.0%   5.5e-28
+ 522  Hemoglobin subunit epsilon             Lagothrix lagotricha                36.6%   5.6e-28
+ 523  Hemoglobin subunit beta                Tamias merriami                     44.1%   5.7e-28
+ 524  Hemoglobin subunit beta-3              Odocoileus virginianus virginianus  42.5%   5.9e-28
+ 525  Hemoglobin subunit beta                Phoenicopterus ruber                38.9%   6.8e-28
+ 526  Hemoglobin subunit epsilon             Pithecia irrorata                   36.6%   6.9e-28
+ 527  Hemoglobin subunit beta                Chloephaga melanoptera              39.7%   7.0e-28
+ 528  Hemoglobin subunit epsilon             Aotus azarai                        36.6%   7.1e-28
+ 529  Hemoglobin subunit beta                Tachyglossus aculeatus aculeatus    40.7%   7.4e-28
+ 530  Hemoglobin subunit beta                Bos grunniens                       43.2%   8.6e-28
+ 531  Hemoglobin subunit beta                Rhea americana                      39.0%   9.6e-28
+ 532  Hemoglobin subunit beta                Erythrolamprus miliaris             41.8%   1.0e-27
+ 533  Hemoglobin subunit beta-A              Bos javanicus                       43.2%   1.1e-27
+ 534  Hemoglobin subunit beta                Hapalemur griseus                   38.6%   1.1e-27
+ 535  Hemoglobin subunit beta                Anas platyrhynchos                  39.0%   1.1e-27
+ 536  Hemoglobin subunit beta                Cynopterus sphinx                   43.4%   1.1e-27
+ 537  Hemoglobin subunit beta                Passer montanus                     40.4%   1.3e-27
+ 538  Hemoglobin cathodic subunit beta       Conger conger                       38.2%   1.4e-27
+ 539  Hemoglobin subunit beta/beta'          Chroicocephalus ridibundus          38.9%   1.5e-27
+ 540  Hemoglobin subunit beta                Anseranas semipalmata               38.9%   1.5e-27
+ 541  Hemoglobin subunit beta                Aptenodytes forsteri                39.6%   1.5e-27
+ 542  Hemoglobin subunit beta                Phalacrocorax carbo                 39.0%   1.7e-27
+ 543  Hemoglobin subunit epsilon             Leontopithecus rosalia              35.9%   1.7e-27
+ 544  Hemoglobin subunit beta                Chelonoidis niger                   38.9%   2.0e-27
+ 545  Hemoglobin subunit beta                Cairina moschata                    39.0%   2.0e-27
+ 546  Hemoglobin subunit beta                Branta canadensis                   39.0%   2.1e-27
+ 547  Hemoglobin subunit epsilon             Pan paniscus                        39.0%   2.2e-27
+ 548  Hemoglobin subunit beta                Ovis aries musimon                  37.0%   2.2e-27
+ 549  Hemoglobin subunit beta                Tragelaphus strepsiceros            43.2%   2.5e-27
+ 550  Hemoglobin subunit beta                Tamias striatus                     42.1%   2.6e-27
+ 551  Hemoglobin subunit beta                Alces alces alces                   42.5%   2.6e-27
+ 552  Hemoglobin subunit beta                Bos taurus                          43.2%   2.6e-27
+ 553  Hemoglobin subunit epsilon-2           Capra hircus                        35.9%   2.7e-27
+ 554  Hemoglobin subunit beta                Astur gentilis                      39.0%   2.7e-27
+ 555  Hemoglobin subunit beta                Columba livia                       38.9%   2.7e-27
+ 556  Hemoglobin subunit beta-1              Drymarchon melanurus erebennus      41.1%   2.8e-27
+ 557  Hemoglobin subunit gamma               Dugong dugon                        36.6%   2.8e-27
+ 558  Hemoglobin subunit beta-C              Ammotragus lervia                   43.3%   3.0e-27
+ 559  Hemoglobin subunit beta                Ciconia ciconia                     39.6%   3.0e-27
+ 560  Hemoglobin A/D subunit beta            Aldabrachelys gigantea              39.0%   3.2e-27
+ 561  Hemoglobin subunit epsilon             Homo sapiens                        39.0%   3.2e-27
+ 562  Hemoglobin subunit beta                Scalopus aquaticus                  38.6%   3.4e-27
+ 563  Hemoglobin subunit beta                Rangifer tarandus                   41.8%   3.6e-27
+ 564  Hemoglobin subunit beta                Lemur catta                         37.9%   4.0e-27
+ 565  Hemoglobin subunit epsilon             Symphalangus syndactylus            37.2%   4.1e-27
+ 566  Hemoglobin subunit beta                Ornithorhynchus anatinus            39.3%   4.2e-27
+ 567  Hemoglobin subunit epsilon             Gallus gallus                       38.2%   4.3e-27
+ 568  Hemoglobin subunit beta-2              Naja naja                           39.6%   4.4e-27
+ 569  Hemoglobin subunit gamma-1             Sapajus apella                      39.7%   4.5e-27
+ 570  Hemoglobin subunit beta                Aquila chrysaetos                   38.3%   4.5e-27
+ 571  Hemoglobin subunit beta                Ailuropoda melanoleuca              40.0%   5.2e-27
+ 572  Hemoglobin subunit epsilon             Pongo pygmaeus                      37.2%   5.4e-27
+ 573  Hemoglobin subunit beta                Aegypius monachus                   38.3%   5.7e-27
+ 574  Hemoglobin subunit gamma-2             Sapajus apella                      39.7%   5.8e-27
+ 575  Hemoglobin subunit epsilon             Cebus olivaceus                     35.9%   6.7e-27
+ 576  Hemoglobin subunit beta                Dasypus novemcinctus                40.7%   6.7e-27
+ 577  Hemoglobin subunit epsilon             Cebus albifrons                     36.9%   8.3e-27
+ 578  Hemoglobin subunit epsilon             Saimiri sciureus                    35.9%   9.3e-27
+ 579  Hemoglobin subunit deltaH              Procavia capensis                   37.9%   9.3e-27
+ 580  Hemoglobin subunit gamma               Alouatta belzebul                   39.7%   1.0e-26
+ 581  Hemoglobin subunit delta               Ailuropoda melanoleuca              40.0%   1.1e-26
+ 582  Hemoglobin subunit delta               Otolemur crassicaudatus             43.4%   1.1e-26
+ 583  Hemoglobin subunit epsilon             Callithrix geoffroyi                38.0%   1.1e-26
+ 584  Hemoglobin subunit beta                Blarina brevicauda                  42.5%   1.2e-26
+ 585  Hemoglobin subunit epsilon             Macaca mulatta                      37.2%   1.2e-26
+ 586  Hemoglobin subunit alpha               Hemitrygon akajei                   43.4%   1.2e-26
+ 587  Hemoglobin subunit deltaH              Heterohyrax brucei                  37.9%   1.2e-26
+ 588  Hemoglobin subunit beta-2              Amblyrhynchus cristatus             39.7%   1.3e-26
+ 589  Hemoglobin subunit gamma               Ateles geoffroyi                    39.7%   1.5e-26
+ 590  Hemoglobin subunit deltaH              Dendrohyrax dorsalis                38.6%   1.6e-26
+ 591  Hemoglobin subunit beta                Microcephalophis gracilis           38.2%   1.8e-26
+ 592  Hemoglobin subunit beta-2              Xenopus laevis                      38.0%   1.9e-26
+ 593  Hemoglobin subunit epsilon             Notamacropus eugenii                43.4%   2.8e-26
+ 594  Hemoglobin subunit beta                Latimeria chalumnae                 38.2%   3.0e-26
+ 595  Hemoglobin subunit beta                Osphranter rufus                    37.2%   3.3e-26
+ 596  Hemoglobin subunit gamma-1             Plecturocebus moloch                39.7%   3.5e-26
+ 597  Hemoglobin subunit beta                Chelonoidis carbonarius             38.9%   3.5e-26
+ 598  Hemoglobin subunit beta                Turdus merula                       39.0%   3.5e-26
+ 599  Hemoglobin subunit beta                Tadarida brasiliensis               43.4%   4.1e-26
+ 600  Hemoglobin subunit gamma               Callithrix jacchus                  39.0%   4.5e-26
+ 601  Hemoglobin subunit epsilon-2           Bos taurus                          35.2%   4.8e-26
+ 602  Hemoglobin subunit beta                Procavia capensis habessinica       42.1%   4.9e-26
+ 603  Hemoglobin cathodic subunit beta       Hoplosternum littorale              36.6%   5.2e-26
+ 604  Hemoglobin subunit beta                Tupaia glis                         38.6%   5.5e-26
+ 605  Hemoglobin subunit beta                Chrysemys picta bellii              39.0%   5.7e-26
+ 606  Hemoglobin subunit beta                Alligator mississippiensis          38.8%   6.5e-26
+ 607  Hemoglobin subunit gamma               Trichechus manatus                  36.6%   7.7e-26
+ 608  Hemoglobin subunit beta                Macropus giganteus                  37.2%   8.6e-26
+ 609  Hemoglobin subunit beta                Notamacropus eugenii                37.2%   9.8e-26
+ 610  Hemoglobin subunit beta                Potorous tridactylus                37.2%   1.0e-25
+ 611  Hemoglobin subunit beta                Apus apus                           37.6%   1.1e-25
+ 612  Hemoglobin subunit gamma               Aotus azarai                        39.0%   1.1e-25
+ 613  Hemoglobin subunit beta-2              Iguana iguana                       38.3%   1.2e-25
+ 614  Hemoglobin subunit beta                Suncus murinus                      44.1%   1.3e-25
+ 615  Hemoglobin subunit gamma               Alouatta seniculus                  39.0%   1.5e-25
+ 616  Hemoglobin subunit alpha-1             Saara hardwickii                    52.2%   1.8e-25
+ 617  Hemoglobin subunit beta-1              Varanus albigularis                 39.0%   2.0e-25
+ 618  Hemoglobin subunit beta                Leiostomus xanthurus                36.6%   2.0e-25
+ 619  Hemoglobin subunit beta                Crocodylus niloticus                38.4%   2.5e-25
+ 620  Hemoglobin subunit beta-Y              Mesocricetus auratus                37.6%   2.5e-25
+ 621  Hemoglobin subunit beta                Tursiops truncatus                  42.1%   2.5e-25
+ 622  Hemoglobin subunit delta               Carlito syrichta                    40.0%   2.8e-25
+ 623  Hemoglobin subunit beta-2              Xenopus borealis                    35.8%   3.4e-25
+ 624  Hemoglobin subunit beta                Silurus asotus                      41.8%   4.3e-25
+ 625  Hemoglobin subunit beta-C(NA)          Ammotragus lervia                   35.5%   4.6e-25
+ 626  Hemoglobin subunit beta                Rhinoceros unicornis                42.8%   4.8e-25
+ 627  Hemoglobin subunit beta-2              Xenopus tropicalis                  39.0%   5.4e-25
+ 628  Hemoglobin subunit beta-2              Chalinolobus morio                  41.4%   5.5e-25
+ 629  Hemoglobin subunit beta-1              Chalinolobus morio                  40.7%   6.3e-25
+ 630  Hemoglobin subunit beta                Microtus xanthognathus              40.0%   6.6e-25
+ 631  Hemoglobin subunit beta                Crocodylus siamensis                37.7%   6.9e-25
+ 632  Hemoglobin subunit beta-M              Didelphis virginiana                35.9%   7.4e-25
+ 633  Hemoglobin fetal subunit beta          Ovis aries                          39.0%   8.3e-25
+ 634  Hemoglobin subunit beta-H1             Mus musculus                        35.2%   8.8e-25
+ 635  Hemoglobin subunit epsilon             Cairina moschata                    36.1%   9.2e-25
+ 636  Hemoglobin subunit beta                Equus caballus                      42.8%   1.3e-24
+ 637  Hemoglobin fetal subunit beta          Capra hircus                        39.7%   1.5e-24
+ 638  Hemoglobin subunit beta                Nycticebus coucang                  40.7%   1.5e-24
+ 639  Hemoglobin subunit beta-1              Oncorhynchus mykiss                 37.3%   1.5e-24
+ 640  Hemoglobin subunit beta-3              Aquarana catesbeiana                38.3%   2.5e-24
+ 641  Hemoglobin subunit beta-A              Seriola quinqueradiata              35.9%   2.6e-24
+ 642  Hemoglobin subunit beta                Loris tardigradus                   40.0%   3.1e-24
+ 643  Hemoglobin subunit gamma               Carlito syrichta                    37.7%   3.2e-24
+ 644  Hemoglobin subunit beta-B              Seriola quinqueradiata              35.9%   3.3e-24
+ 645  Hemoglobin subunit beta                Ceratotherium simum                 42.1%   3.4e-24
+ 646  Hemoglobin subunit beta-1              Xenopus laevis                      33.3%   4.2e-24
+ 647  Hemoglobin subunit beta                Equus hemionus kulan                42.1%   5.1e-24
+ 648  Hemoglobin subunit beta-2              Sphenodon punctatus                 38.3%   6.3e-24
+ 649  Hemoglobin subunit beta                Pogonophryne scotti                 41.1%   6.6e-24
+ 650  Hemoglobin subunit beta                Salmo salar                         38.5%   8.2e-24
+ 651  Hemoglobin subunit beta-1              Xenopus borealis                    33.3%   8.9e-24
+ 652  Hemoglobin subunit alpha               Somniosus microcephalus             44.3%   1.0e-23
+ 653  Hemoglobin subunit beta                Eulemur fulvus fulvus               40.4%   1.5e-23
+ 654  Hemoglobin subunit beta-1/2            Physeter macrocephalus              39.3%   1.8e-23
+ 655  Hemoglobin subunit beta                Squalus acanthias                   43.8%   1.9e-23
+ 656  Hemoglobin subunit beta-H0             Mus musculus                        34.5%   5.0e-23
+ 657  Hemoglobin fetal subunit beta          Bos taurus                          39.0%   6.0e-23
+ 658  Hemoglobin subunit beta-2              Danio rerio                         35.9%   6.1e-23
+ 659  Hemoglobin anodic subunit beta         Gymnothorax unicolor                36.6%   6.4e-23
+ 660  Hemoglobin subunit beta                Oncorhynchus nerka                  38.5%   6.5e-23
+ 661  Hemoglobin heart muscle subunit alpha- Aquarana catesbeiana                35.8%   7.2e-23
+ 662  Hemoglobin subunit beta                Artedidraco orianae                 38.7%   9.9e-23
+ 663  Hemoglobin subunit beta-1              Danio rerio                         35.9%   1.2e-22
+ 664  Hemoglobin subunit beta-4              Oncorhynchus mykiss                 38.0%   1.2e-22
+ 665  Hemoglobin subunit beta-1              Sphenodon punctatus                 39.8%   1.3e-22
+ 666  Hemoglobin subunit beta-1              Gadus morhua                        34.0%   1.3e-22
+ 667  Hemoglobin subunit beta                Caretta caretta                     34.8%   2.0e-22
+ 668  Hemoglobin subunit beta                Lama glama                          39.3%   2.8e-22
+ 669  Hemoglobin subunit beta                Pagrus major                        33.8%   2.9e-22
+ 670  Hemoglobin anodic subunit beta         Anguilla anguilla                   35.2%   4.4e-22
+ 671  Hemoglobin subunit beta                Camelus bactrianus                  39.3%   7.8e-22
+ 672  Hemoglobin subunit beta                Thunnus thynnus                     41.1%   8.3e-22
+ 673  Hemoglobin subunit beta                Notothenia neglecta                 37.9%   1.0e-21
+ 674  Hemoglobin subunit beta-C              Trematomus newnesi                  38.2%   1.1e-21
+ 675  Hemoglobin subunit beta                Cottoperca gobio                    38.5%   1.3e-21
+ 676  Hemoglobin subunit beta-2              Cygnodraco mawsoni                  39.3%   1.4e-21
+ 677  Hemoglobin subunit beta                Paleosuchus palpebrosus             36.6%   1.9e-21
+ 678  Hemoglobin subunit beta-3              Somniosus microcephalus             39.0%   2.0e-21
+ 679  Hemoglobin subunit beta                Pelophylax lessonae                 35.8%   2.1e-21
+ 680  Hemoglobin subunit beta                Caiman crocodilus                   35.8%   2.4e-21
+ 681  Hemoglobin subunit beta-1              Xenopus tropicalis                  32.2%   2.5e-21
+ 682  Hemoglobin subunit beta-A/B            Cyprinus carpio                     34.3%   2.9e-21
+ 683  Hemoglobin subunit beta                Gymnodraco acuticeps                38.7%   4.1e-21
+ 684  Hemoglobin subunit beta                Lepidosiren paradoxa                38.5%   4.2e-21
+ 685  Hemoglobin subunit beta                Notothenia angustata                37.9%   4.6e-21
+ 686  Hemoglobin subunit beta-2              Pseudaphritis urvillii              38.5%   4.6e-21
+ 687  Hemoglobin subunit beta-1              Anarhichas minor                    37.9%   4.9e-21
+ 688  Hemoglobin subunit beta-2              Somniosus microcephalus             39.3%   7.0e-21
+ 689  Hemoglobin subunit beta-1              Eleginops maclovinus                37.1%   7.4e-21
+ 690  Hemoglobin subunit beta-1              Tapirus terrestris                  40.0%   8.0e-21
+ 691  Hemoglobin subunit beta-1              Boreogadus saida                    34.0%   9.3e-21
+ 692  Hemoglobin subunit beta-1              Cygnodraco mawsoni                  37.9%   9.3e-21
+ 693  Hemoglobin subunit beta                Decapterus maruadsi                 34.5%   1.3e-20
+ 694  Hemoglobin subunit beta                Trematomus newnesi                  37.1%   2.2e-20
+ 695  Hemoglobin subunit beta                Carassius auratus                   33.6%   2.7e-20
+ 696  Hemoglobin subunit beta-1/2            Trematomus newnesi                  37.1%   2.8e-20
+ 697  Hemoglobin subunit beta-2              Tapirus terrestris                  40.4%   3.0e-20
+ 698  Hemoglobin subunit beta                Heterodontus portusjacksoni         34.5%   3.2e-20
+ 699  Hemoglobin subunit beta-C              Trematomus bernacchii               37.7%   3.6e-20
+ 700  Hemoglobin subunit beta-2              Arctogadus glacialis                36.3%   4.0e-20
+ 701  Hemoglobin cathodic subunit beta       Ophisurus serpens                   35.4%   4.9e-20
+ 702  Hemoglobin subunit beta-1              Arctogadus glacialis                34.6%   6.6e-20
+ 703  Hemoglobin subunit beta-Z              Mesocricetus auratus                43.3%   6.6e-20
+ 704  Hemoglobin subunit beta                Merlangius merlangus                35.5%   7.3e-20
+ 705  Hemoglobin subunit beta-1              Gobionotothen gibberifrons          37.9%   7.4e-20
+ 706  Hemoglobin subunit beta-0              Pagothenia borchgrevinki            37.7%   9.0e-20
+ 707  Hemoglobin subunit beta-3              Muraena helena                      33.8%   9.7e-20
+ 708  Hemoglobin subunit beta                Electrophorus electricus            34.9%   1.0e-19
+ 709  Hemoglobin subunit beta-2              Anarhichas minor                    36.9%   1.1e-19
+ 710  Hemoglobin subunit beta                Melanogrammus aeglefinus            36.3%   1.1e-19
+ 711  Hemoglobin subunit beta-2              Lycodes reticulatus                 38.7%   1.2e-19
+ 712  Hemoglobin subunit beta-1              Lycodes reticulatus                 38.7%   1.3e-19
+ 713  Hemoglobin subunit beta                Chelidonichthys kumu                36.9%   1.5e-19
+ 714  Hemoglobin subunit beta-1              Pagothenia borchgrevinki            35.5%   2.7e-19
+ 715  Hemoglobin subunit beta                Trematomus bernacchii               37.1%   2.8e-19
+ 716  Hemoglobin subunit beta-1              Pseudaphritis urvillii              37.9%   2.8e-19
+ 717  Hemoglobin subunit beta-1              Triturus cristatus                  38.7%   3.0e-19
+ 718  Hemoglobin subunit zeta                Notamacropus eugenii                52.6%   3.4e-19
+ 719  Hemoglobin subunit beta-1              Dissostichus eleginoides            37.1%   3.5e-19
+ 720  Hemoglobin subunit beta                Trematomus hansoni                  37.1%   4.0e-19
+ 721  Hemoglobin subunit beta-2              Telmatobius peruvianus              32.9%   4.9e-19
+ 722  Hemoglobin subunit beta-2              Gobionotothen gibberifrons          36.9%   5.2e-19
+ 723  Hemoglobin subunit beta-2              Boreogadus saida                    34.7%   5.9e-19
+ 724  Hemoglobin subunit beta-2              Dissostichus eleginoides            36.9%   8.8e-19
+ 725  Cytoglobin-2                           Danio rerio                         31.5%   1.2e-18
+ 726  Hemoglobin subunit beta-2              Gadus morhua                        34.7%   2.0e-18
+ 727  Hemoglobin subunit beta-1              Liparis tunicatus                   33.3%   4.8e-18
+ 728  Hemoglobin subunit beta                Aquarana catesbeiana                32.5%   1.9e-17
+ 729  Hemoglobin subunit beta-1              Somniosus microcephalus             37.8%   1.9e-17
+ 730  Hemoglobin subunit beta                Bathyraja eatonii                   39.3%   4.6e-17
+ 731  Hemoglobin subunit beta                Dasyurus viverrinus                 43.0%   7.1e-17
+ 732  Cytoglobin-2                           Oryzias latipes                     29.7%   2.9e-16
+ 733  Hemoglobin subunit beta                Gadus morhua                        33.1%   5.1e-16
+ 734  Globin                                 Lampetra fluviatilis                31.8%   5.7e-16
+ 735  Cytoglobin-1                           Oryzias latipes                     27.7%   6.6e-16
+ 736  Hemoglobin subunit beta-1              Torpedo marmorata                   34.6%   1.3e-15
+ 737  Cytoglobin-1                           Danio rerio                         30.9%   1.5e-15
+ 738  Globin-5                               Petromyzon marinus                  31.8%   1.5e-15
+ 739  Hemoglobin subunit beta                Mustelus griseus                    35.7%   1.8e-15
+ 740  Globin-3                               Petromyzon marinus                  31.1%   2.1e-15
+ 741  Globin-2                               Petromyzon marinus                  31.1%   2.3e-15
+ 742  Hemoglobin subunit beta-2              Triturus cristatus                  32.4%   5.6e-15
+ 743  Hemoglobin subunit beta-2              Torpedo marmorata                   33.3%   2.0e-14
+ 744  Cytoglobin                             Homo sapiens                        28.1%   3.6e-14
+ 745  Globin-1                               Petromyzon marinus                  30.4%   4.6e-14
+ 746  Hemoglobin subunit beta                Hemitrygon akajei                   32.6%   6.6e-13
+ 747  Cytoglobin                             Rattus norvegicus                   26.7%   4.6e-12
+ 748  Cytoglobin                             Mus musculus                        26.7%   4.9e-12
+ 749  Globin-2                               Mordacia mordax                     29.1%   1.2e-11
+ 750  Globin-1                               Mordacia mordax                     29.5%   3.5e-11
+ 751  Globin-3                               Mordacia mordax                     29.1%   4.1e-11
+ 752  Hemoglobin subunit beta-1              Saara hardwickii                    32.5%   3.2e-10
+ 753  Hemoglobin subunit alpha-2             Saara hardwickii                    62.5%   5.1e-10
+ 754  Globin D, coelomic                     Molpadia arenicola                  28.8%   1.3e-09
+ 755  Myoglobin                              Ctenodactylus gundi                 28.9%   3.2e-09
+ 756  Myoglobin                              Alligator mississippiensis          28.7%   5.4e-09
+ 757  Myoglobin                              Meleagris gallopavo                 28.9%   7.5e-09
+ 758  Myoglobin                              Lepilemur mustelinus                29.1%   9.7e-09
+ 759  Myoglobin                              Lagostomus maximus                  28.9%   1.2e-08
+ 760  Myoglobin                              Didelphis virginiana                27.7%   1.3e-08
+ 761  Myoglobin                              Ochotona curzoniae                  28.2%   1.6e-08
+ 762  Myoglobin                              Zalophus californianus              29.1%   2.0e-08
+ 763  Myoglobin                              Hystrix cristata                    28.2%   2.3e-08
+ 764  Myoglobin                              Ochotona princeps                   28.2%   2.5e-08
+ 765  Myoglobin                              Caretta caretta                     26.8%   2.6e-08
+ 766  Myoglobin                              Cerorhinca monocerata               27.5%   2.9e-08
+ 767  Myoglobin                              Aethia pygmaea                      27.5%   3.9e-08
+ 768  Myoglobin                              Gorilla beringei                    27.5%   4.6e-08
+ 769  Myoglobin                              Chelonia mydas                      26.8%   4.7e-08
+ 770  Myoglobin                              Hylobates agilis                    27.5%   6.0e-08
+ 771  Myoglobin                              Lutra lutra                         26.4%   8.4e-08
+ 772  Myoglobin                              Homo sapiens                        27.5%   9.0e-08
+ 773  Myoglobin                              Tupaia glis                         27.5%   1.0e-07
+ 774  Myoglobin                              Anas poecilorhyncha                 28.2%   1.4e-07
+ 775  Myoglobin                              Meles meles                         28.2%   1.9e-07
+ 776  Myoglobin                              Phalacrocorax capillatus            27.5%   1.9e-07
+ 777  Myoglobin                              Pan troglodytes                     27.5%   2.1e-07
+ 778  Myoglobin                              Sus scrofa                          27.5%   2.5e-07
+ 779  Myoglobin                              Cyprinus carpio                     29.9%   2.9e-07
+ 780  Myoglobin                              Uria lomvia                         26.8%   3.2e-07
+ 781  Myoglobin                              Papio anubis                        27.5%   3.8e-07
+ 782  Myoglobin                              Capra hircus                        28.9%   4.2e-07
+ 783  Myoglobin                              Danio rerio                         30.7%   4.4e-07
+ 784  Myoglobin                              Proechimys guairae                  26.8%   4.4e-07
+ 785  Myoglobin                              Ornithorhynchus anatinus            27.7%   4.9e-07
+ 786  Myoglobin                              Macaca fascicularis                 27.5%   5.1e-07
+ 787  Myoglobin                              Nannospalax ehrenbergi              25.0%   5.4e-07
+ 788  Myoglobin                              Graptemys geographica               25.7%   5.4e-07
+ 789  Myoglobin                              Perodicticus potto edwarsi          26.8%   7.1e-07
+ 790  Myoglobin                              Ondatra zibethicus                  25.7%   8.7e-07
+ 791  Myoglobin                              Rousettus aegyptiacus               27.5%   8.9e-07
+ 792  Myoglobin                              Phoca vitulina                      27.7%   9.2e-07
+ 793  Myoglobin                              Pseudochaenichthys georgianus       33.6%   1.2e-06
+ 794  Myoglobin                              Dromaius novaehollandiae            27.5%   1.2e-06
+ 795  Myoglobin                              Nycticebus coucang                  26.8%   1.5e-06
+ 796  Myoglobin                              Bos taurus                          27.5%   1.6e-06
+ 797  Myoglobin                              Balaenoptera acutorostrata          27.7%   2.0e-06
+ 798  Myoglobin                              Heterodontus portusjacksoni         24.1%   2.3e-06
+ 799  Myoglobin-2                            Stenella attenuata                  27.5%   2.4e-06
+ 800  Myoglobin                              Pongo pygmaeus                      26.8%   2.7e-06
+ 801  Myoglobin                              Megaptera novaeangliae              27.0%   3.7e-06
+ 802  Myoglobin                              Canis lupus familiaris              27.5%   3.7e-06
+ 803  Myoglobin                              Phocoenoides dalli dalli            26.4%   3.8e-06
+ 804  Myoglobin                              Rangifer tarandus                   26.8%   4.0e-06
+ 805  Myoglobin                              Vulpes chama                        27.5%   4.5e-06
+ 806  Myoglobin                              Oryctolagus cuniculus               27.5%   5.2e-06
+ 807  Myoglobin                              Erinaceus europaeus                 26.8%   5.6e-06
+ 808  Myoglobin                              Lycaon pictus                       27.5%   7.0e-06
+ 809  Myoglobin                              Delphinus delphis                   26.8%   7.0e-06
+ 810  Myoglobin                              Osphranter rufus                    27.5%   7.4e-06
+ 811  Myoglobin                              Cervus elaphus                      26.8%   7.7e-06
+ 812  Myoglobin                              Globicephala melas                  26.8%   8.0e-06
+ 813  Myoglobin                              Channichthys rhinoceratus           28.7%   8.1e-06
+ 814  Myoglobin                              Sciurus vulgaris                    26.2%   8.3e-06
+ 815  Myoglobin                              Saimiri sciureus                    27.5%   9.0e-06
+ 816  Myoglobin                              Tachyglossus aculeatus aculeatus    26.4%   9.1e-06
+ 817  Myoglobin                              Orcinus orca                        26.8%   9.4e-06
+ 818  Myoglobin                              Eschrichtius robustus               26.4%   9.6e-06

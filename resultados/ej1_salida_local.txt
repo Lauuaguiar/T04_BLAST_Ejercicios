@@ -1,0 +1,72 @@
+[local] blastn.exe -query .\datos\ej1_paciente_lcr.fasta -db .\datos\16S_ribosomal_RNA\16S_ribosomal_RNA -out .\resultados\ej1_blastn_16S_local.xml -num_threads 4 -outfmt 5 -task blastn -max_target_seqs 10
+
+Consulta: paciente_LCR_16S
+Longitud de la consulta: 56
+Hits encontrados: 10
+
+#1  gi|559795353|ref|NR_104946.1|
+    Neisseria meningitidis strain M1027 16S ribosomal RNA, partial sequence
+    E-value: 2.12e-22 | Bitscore: 102.3 | Score: 112
+    Identidad: 56/56 (100.0 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 4.0 %
+
+#2  gi|1269860224|ref|NR_026079.2|
+    Neisseria gonorrhoeae strain NCTC 8375 16S ribosomal RNA, complete sequence
+    E-value: 9.02e-21 | Bitscore: 97.8 | Score: 107
+    Identidad: 55/56 (98.2 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 3.6 %
+
+#3  gi|659364471|ref|NR_121688.1|
+    Neisseria sicca ATCC 29256 16S ribosomal RNA, partial sequence
+    E-value: 9.02e-21 | Bitscore: 97.8 | Score: 107
+    Identidad: 55/56 (98.2 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 3.7 %
+
+#4  gi|659364465|ref|NR_121687.1|
+    Neisseria cinerea strain ATCC 14685 16S ribosomal RNA, partial sequence
+    E-value: 9.02e-21 | Bitscore: 97.8 | Score: 107
+    Identidad: 55/56 (98.2 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 3.7 %
+
+#5  gi|645320533|ref|NR_117717.1|
+    Neisseria mucosa strain DSM 17611 16S ribosomal RNA, partial sequence
+    E-value: 9.02e-21 | Bitscore: 97.8 | Score: 107
+    Identidad: 55/56 (98.2 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 3.6 %
+
+#6  gi|645320512|ref|NR_117701.1|
+    Neisseria macacae strain M-740 16S ribosomal RNA, partial sequence
+    E-value: 9.02e-21 | Bitscore: 97.8 | Score: 107
+    Identidad: 55/56 (98.2 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 3.7 %
+
+#7  gi|645320506|ref|NR_117696.1|
+    Neisseria mucosa strain N16 16S ribosomal RNA, partial sequence
+    E-value: 9.02e-21 | Bitscore: 97.8 | Score: 107
+    Identidad: 55/56 (98.2 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 3.7 %
+
+#8  gi|645320503|ref|NR_117694.1|
+    Neisseria perflava strain Branham 7078 16S ribosomal RNA, partial sequence
+    E-value: 9.02e-21 | Bitscore: 97.8 | Score: 107
+    Identidad: 55/56 (98.2 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 3.7 %
+
+#9  gi|645320501|ref|NR_117692.1|
+    Neisseria weaveri strain 8142 16S ribosomal RNA, partial sequence
+    E-value: 9.02e-21 | Bitscore: 97.8 | Score: 107
+    Identidad: 55/56 (98.2 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 3.7 %
+
+#10  gi|1491514408|ref|NR_159156.1|
+    Neisseria dumasiana strain 93087 16S ribosomal RNA, partial sequence
+    E-value: 9.02e-21 | Bitscore: 97.8 | Score: 107
+    Identidad: 55/56 (98.2 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 3.8 %
+
+======================================================================
+Mejor coincidencia: Neisseria meningitidis strain M1027 16S ribosomal RNA, partial sequence
+DIAGNÓSTICO: Neisseria meningitidis (meningococo).
+¡ESTAMOS ANTE UNA EMERGENCIA VITAL! Iniciar antibioterapia empírica
+y activar el protocolo de salud pública (quimioprofilaxis de contactos).
+======================================================================

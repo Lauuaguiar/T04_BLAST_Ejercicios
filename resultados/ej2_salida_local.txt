@@ -1,0 +1,82 @@
+Secuencia de partida: 70 nt, GC = 68.6 %
+
+Traducción en los 6 marcos de lectura ('*' = codón de parada):
+  +1: LSWDLAKVRTDLPLEVDFAKRRE   paradas=0
+  +2: SPGTWPRCAPTCPWRWTSPKGGS   paradas=0
+  +3: LLGPGQGAHRPAPGGGLRQKAG   paradas=0
+  -1: APAFWRSPPPGAGRCAPWPGPRR   paradas=0
+  -2: LPPFGEVHLQGQVGAHLGQVPGE   paradas=0
+  -3: SRLLAKSTSRGRSVRTLARSQE   paradas=0
+[local] blastx.exe -query .\datos\ej2_adn_geiser.fasta -db .\datos\swissprot\swissprot -out .\resultados\ej2_blastx_swissprot_local.xml -num_threads 4 -outfmt 5 -max_target_seqs 10
+
+Consulta: adn_geiser_yellowstone
+Longitud de la consulta: 70
+Hits encontrados: 10
+
+#1  sp|P19821.1|
+    RecName: Full=DNA polymerase I, thermostable; AltName: Full=Taq polymerase 1 [Th
+    E-value: 2.59e-08 | Bitscore: 48.9 | Score: 115
+    Identidad: 23/23 (100.0 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 98.6 % | Cobertura subject: 2.8 %
+
+#2  sp|P80194.2|
+    RecName: Full=DNA polymerase I, thermostable; AltName: Full=TAC polymerase 1 [Th
+    E-value: 2.56e-03 | Bitscore: 35.0 | Score: 79
+    Identidad: 16/23 (69.6 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 98.6 % | Cobertura subject: 2.8 %
+
+#3  sp|P52028.2|
+    RecName: Full=DNA polymerase I, thermostable; AltName: Full=Tth polymerase 1 [Th
+    E-value: 2.69e-03 | Bitscore: 35.0 | Score: 79
+    Identidad: 16/23 (69.6 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 98.6 % | Cobertura subject: 2.8 %
+
+#4  sp|O52225.1|
+    RecName: Full=DNA polymerase I, thermostable; AltName: Full=TFI polymerase 1 [Th
+    E-value: 3.61e-03 | Bitscore: 34.7 | Score: 78
+    Identidad: 16/22 (72.7 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 94.3 % | Cobertura subject: 2.6 %
+
+#5  sp|P30313.1|
+    RecName: Full=DNA polymerase I, thermostable; AltName: Full=Tfl polymerase 1 [Th
+    E-value: 7.55e-03 | Bitscore: 33.5 | Score: 75
+    Identidad: 15/22 (68.2 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 94.3 % | Cobertura subject: 2.6 %
+
+#6  sp|P52027.2|
+    RecName: Full=DNA polymerase I; Short=POL I [Deinococcus radiodurans R1 = ATCC 1
+    E-value: 2.19e+00 | Bitscore: 26.6 | Score: 57
+    Identidad: 11/22 (50.0 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 94.3 % | Cobertura subject: 2.3 %
+
+#7  sp|A5PF08.1|
+    RecName: Full=Choline transporter-like protein 4; AltName: Full=Solute carrier f
+    E-value: 2.52e+00 | Bitscore: 26.6 | Score: 57
+    Identidad: 9/18 (50.0 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 77.1 % | Cobertura subject: 2.5 %
+
+#8  sp|P58854.2|
+    RecName: Full=Gamma-tubulin complex component 3; Short=GCP-3 [Mus musculus]
+    E-value: 4.42e+00 | Bitscore: 25.8 | Score: 55
+    Identidad: 10/19 (52.6 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 81.4 % | Cobertura subject: 2.1 %
+
+#9  sp|O75417.2|
+    RecName: Full=DNA polymerase theta; AltName: Full=DNA polymerase eta; Includes: 
+    E-value: 5.73e+00 | Bitscore: 25.4 | Score: 54
+    Identidad: 8/9 (88.9 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 38.6 % | Cobertura subject: 0.3 %
+
+#10  sp|C5FZT5.1|
+    RecName: Full=Flap endonuclease 1; Short=FEN-1; AltName: Full=Flap structure-spe
+    E-value: 6.38e+00 | Bitscore: 25.4 | Score: 54
+    Identidad: 8/19 (42.1 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 81.4 % | Cobertura subject: 4.8 %
+
+======================================================================
+PROTEÍNA DESCUBIERTA: DNA polymerase I, thermostable (Taq polymerase 1)
+Organismo: Thermus aquaticus
+Accesión: P19821
+Marco de lectura en el que aparece: +1
+Identidad 100.0 % | E-value 2.59e-08
+======================================================================
