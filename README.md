@@ -9,7 +9,7 @@ interpretación están en **[INFORME.md](INFORME.md)**.
 | 1. Alerta epidemiológica | `blastn` | 16S_ribosomal_RNA | online y local | *Neisseria meningitidis* |
 | 2. Caza de enzimas | `blastx` | Swiss-Prot | local | Taq polimerasa (*Thermus aquaticus*) |
 | 3. Proteínas célebres | `tblastn` | Genoma humano GRCh38.p14 | local, una sola ejecución | *MB* (chr22), *ALB* (chr4), *OXT* (chr20) |
-| 4. Árbol de la vida | `blastp` | nr | online | ver informe |
+| 4. Árbol de la vida | `blastp` | nr (+ Swiss-Prot) | online (+ local) | Top 10 de nr: hemoglobina α humana y gorila; Swiss-Prot recorre los vertebrados |
 
 ## Estructura
 
@@ -52,6 +52,7 @@ python ejercicio1_alerta_epidemiologica.py           # misma búsqueda, online
 python ejercicio2_caza_de_enzimas.py --local
 python ejercicio3_proteinas_celebres.py --local
 python ejercicio4_arbol_de_la_vida.py
+python ejercicio4_arbol_de_la_vida.py --local   # complemento contra Swiss-Prot
 ```
 
 Las búsquedas online guardan su XML en `resultados/`. Si el XML ya existe, el
@@ -59,6 +60,15 @@ script lo reutiliza en lugar de volver a consultar al NCBI; para repetir una
 búsqueda basta con borrarlo. Si el NCBI tarda o se corta la conexión, el
 identificador de la búsqueda (RID) queda en un fichero `.rid` y el script la
 retoma al volver a ejecutarlo.
+
+Si la cola del NCBI no deja completar una búsqueda (le pasó al ejercicio 4
+contra nr), se puede lanzar desde la web de BLAST y descargar su XML con el
+RID; guardado con el nombre que espera el script, este lo procesa igual:
+
+```powershell
+curl.exe -o ..\resultados\ej4_blastp_nr_online.xml "https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Get&FORMAT_TYPE=XML&RID=<RID>"
+esultadosej4_blastp_nr_online.xml "https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Get&FORMAT_TYPE=XML&RID=<RID>"
+```
 
 ## Bases de datos locales
 

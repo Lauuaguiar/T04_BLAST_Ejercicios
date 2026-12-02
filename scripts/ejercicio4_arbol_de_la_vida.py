@@ -5,14 +5,16 @@ Partimos de la hemoglobina alfa humana (UniProt P69905, gen HBA1) y buscamos
 con blastp en la base de datos nr del NCBI para ver cómo se conserva la
 proteína transportadora de oxígeno entre vertebrados.
 
-Detalle importante: si buscamos en nr sin más, los 10 primeros puestos se los
-llevan copias casi idénticas de la propia proteína humana (variantes,
-estructuras PDB, entradas redundantes) y de otros primates. Para que el
-"árbol" tenga ramas, hacemos tres búsquedas:
+Detalle importante: en nr los 10 primeros puestos se los llevan copias casi
+idénticas de la propia proteína humana (variantes, estructuras PDB, entradas
+redundantes) y de otros primates. Para ver el "árbol" completo se complementa
+con la misma búsqueda en local contra Swiss-Prot (opción --local), que tiene
+una sola entrada revisada por proteína y especie.
 
-  A) nr tal cual, los 10 mejores resultados (lo que pide el enunciado).
-  B) nr excluyendo Homo sapiens, para ver qué especies aparecen primero.
-  C) nr excluyendo mamíferos, para llegar a aves, reptiles, anfibios y peces.
+Nota: se probó también a filtrar nr por taxonomía (entrez_query
+"NOT Homo sapiens[organism]" / "NOT Mammalia[organism]"), pero el NCBI
+cancela esas búsquedas por exceder su límite de CPU ("CPU usage limit was
+exceeded"), así que se descartaron.
 
 Uso:
     python ejercicio4_arbol_de_la_vida.py            # nr, online (lo que pide el enunciado)
@@ -21,7 +23,6 @@ Uso:
 
 import re
 import sys
-from concurrent.futures import ThreadPoolExecutor
 
 from Bio import SearchIO, SeqIO
 
@@ -93,31 +94,11 @@ def main():
         modo_local()
         return
 
-    # Tres búsquedas contra nr. Se envían a la vez (en hilos) porque cada una
-    # puede pasar mucho tiempo en la cola del NCBI.
-    busquedas = [
-        # A) Lo que pide el enunciado: blastp contra nr, 10 mejores
-        ("A) blastp contra nr - 10 mejores resultados",
-         "ej4_blastp_nr_online.xml", {}, 10),
-        # B) Quitando la especie humana: ¿quién es nuestro pariente más cercano?
-        ("B) blastp contra nr excluyendo Homo sapiens - 10 mejores",
-         "ej4_blastp_nr_sin_humano_online.xml",
-         {"entrez_query": "NOT Homo sapiens[organism]"}, 10),
-        # C) Quitando todos los mamíferos: aves, reptiles, anfibios y peces
-        ("C) blastp contra nr excluyendo mamíferos - 20 mejores",
-         "ej4_blastp_nr_sin_mamiferos_online.xml",
-         {"entrez_query": "NOT Mammalia[organism]"}, 20),
-    ]
-    with ThreadPoolExecutor(max_workers=3) as hilos:
-        futuros = [
-            hilos.submit(blast_online, "blastp", "nr", secuencia, DIR_RESULTADOS / xml,
-                         hitlist_size=n, **filtro)
-            for _, xml, filtro, n in busquedas
-        ]
-        archivos = [f.result() for f in futuros]
-
-    for (titulo, _, _, n), xml in zip(busquedas, archivos):
-        tabla_resumen(SearchIO.read(xml, "blast-xml"), titulo, n=n)
+    # Lo que pide el enunciado: blastp contra nr, 10 mejores resultados
+    xml = blast_online("blastp", "nr", secuencia,
+                       DIR_RESULTADOS / "ej4_blastp_nr_online.xml", hitlist_size=10)
+    tabla_resumen(SearchIO.read(xml, "blast-xml"),
+                  "blastp contra nr - 10 mejores resultados")
 
 
 if __name__ == "__main__":

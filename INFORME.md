@@ -373,22 +373,69 @@ Lo que pide el enunciado es `blastp` contra **nr** (*non-redundant*, la
 mayor colección de proteínas del NCBI), imprimiendo los 10 mejores
 resultados.
 
-Pero si se busca en nr sin más, los diez primeros puestos se los reparten
-copias casi idénticas de la propia hemoglobina humana (variantes, estructuras
-cristalográficas, entradas duplicadas) y de otros primates: el "árbol" no
-tendría ramas. Por eso el script lanza tres búsquedas a la vez:
+nr no se puede descargar a un equipo personal (ocupa cientos de GB), así que
+esta búsqueda tiene que ser online. Fue la parte más difícil de completar: las
+peticiones enviadas desde el script por la API del NCBI pasaron horas en cola
+y, en tres ocasiones, el identificador de la búsqueda (RID) caducó antes de
+poder recoger el resultado. Finalmente se lanzó desde el formulario web de
+BLAST con los mismos parámetros (blastp, nr, 10 resultados) y el XML se
+descargó a partir de su RID (`H05PUBK1014`). El script lo lee de
+`resultados/` igual que si lo hubiera obtenido él mismo.
 
-- **A)** nr sin filtros, los 10 mejores (lo que pide el enunciado).
-- **B)** nr excluyendo *Homo sapiens* (`entrez_query="NOT Homo sapiens[organism]"`),
-  para ver quiénes son nuestros parientes más cercanos.
-- **C)** nr excluyendo a todos los mamíferos, para llegar a aves, reptiles,
-  anfibios y peces.
+Se intentó además filtrar nr por taxonomía (excluyendo *Homo sapiens* y, en
+otra búsqueda, a todos los mamíferos), pero el NCBI canceló ambas con el
+mensaje *CPU usage limit was exceeded*: filtrar por organismo una base del
+tamaño de nr supera el tiempo de cálculo que el servicio público concede a
+cada búsqueda.
 
-Como complemento, el mismo `blastp` se ejecutó en local contra
+Como se verá, el top 10 de nr está copado por la propia hemoglobina humana.
+Por eso, como complemento, el mismo `blastp` se ejecutó en local contra
 **Swiss-Prot**. Al ser una base revisada a mano, con una entrada por proteína
 y especie, muestra la diversidad de especies sin redundancia. Pidiendo
 suficientes resultados (hasta 1 000, con E < 10⁻⁵) llega además hasta los
 parientes más lejanos de la hemoglobina dentro de nuestro propio genoma.
+
+### Resultados en nr (online): los 10 mejores
+
+| # | Entrada | Descripción | Especie | Identidad | Diferencia | E-value |
+|---|---|---|---|---|---|---|
+| 1 | AAX29522.1 | Hemoglobina α2 (construcción sintética) | — | 142/142 (100 %) | — | 3,3·10⁻⁹⁷ |
+| 2 | NP_000508.1 | Hemoglobina subunidad α (RefSeq) | *Homo sapiens* | 142/142 (100 %) | — | 4,9·10⁻⁹⁷ |
+| 3 | 3IA3, cadena B | Estructura cristalográfica (PDB) | *Homo sapiens* | 142/142 (100 %) | — | 5,9·10⁻⁹⁷ |
+| 4 | AKZ66543.1 | Cadena α2 mutante | *Homo sapiens* | 141/142 (99,3 %) | L92I | 8,1·10⁻⁹⁷ |
+| 5 | AXY55002.1 | Subunidad α2 mutante | *Homo sapiens* | 141/142 (99,3 %) | K128R | 9,8·10⁻⁹⁷ |
+| 6 | AAN04486.1 | Hemoglobina α2 | *Homo sapiens* | 141/142 (99,3 %) | V63M | 1,4·10⁻⁹⁶ |
+| 7 | AAF72612.1 | Globina α2 | *Homo sapiens* | 141/142 (99,3 %) | R32K | 2,0·10⁻⁹⁶ |
+| 8 | SAI82135.1 | Globina C1 (anotación TPA) | *Homo sapiens* | 142/142 (100 %) | — | 2,1·10⁻⁹⁶ |
+| 9 | XP_030858703.1 | Hemoglobina subunidad α | *Gorilla gorilla gorilla* | 141/142 (99,3 %) | E24D | 2,5·10⁻⁹⁶ |
+| 10 | ABF56145.1 | Híbrido α1-α2 | *Homo sapiens* | 141/142 (99,3 %) | N69K | 3,9·10⁻⁹⁶ |
+
+*La columna "Diferencia" indica el único cambio respecto a la consulta
+(aminoácido humano, posición, aminoácido de la entrada). Cobertura de la
+consulta: 100 % en los diez casos. Búsqueda del 02/12/2026.*
+
+**Qué nos dice este top 10.** Nueve de los diez resultados son la propia
+hemoglobina α humana registrada de distintas maneras: la secuencia de
+referencia de RefSeq, una estructura de rayos X, una construcción sintética
+para expresarla en el laboratorio y varias variantes de un solo aminoácido
+descritas en pacientes o en estudios de laboratorio. Que aparezcan entradas
+"α2" con un 100 % de identidad no es un error: los genes *HBA1* y *HBA2* son
+dos copias en tándem que codifican exactamente la misma proteína. El único
+representante de otra especie es el gorila, en el puesto 9, con un solo cambio
+conservador (ácido glutámico por ácido aspártico, ambos ácidos).
+
+También se aprecia que nr no es tan "no redundante" como su nombre indica:
+agrupa las secuencias idénticas en una sola entrada, pero basta una mutación
+puntual, una etiqueta distinta o un fragmento más largo para que aparezcan como
+resultados separados. Un detalle curioso es la entrada 8 (globina C1), que
+tiene un bitscore algo mayor que las mutantes y aun así queda por detrás. Es
+una proteína más larga (177 aa) y el servidor del NCBI ajusta el E-value según
+la composición y la longitud de cada secuencia. El orden de la lista lo marca
+el E-value, no el bitscore.
+
+Con este top 10 el "árbol de la vida" apenas tiene una rama (el gorila). Para
+recorrerlo hace falta una base de datos sin tanta redundancia, que es lo que
+aporta Swiss-Prot.
 
 ### Resultados en Swiss-Prot (local): los 10 mejores
 
@@ -440,8 +487,6 @@ de nuestro propio genoma (**parálogos**):
 | Hemoglobina épsilon | 39,0 % | 3·10⁻²⁷ | Cadena tipo β embrionaria |
 | Citoglobina | 28,1 % | 4·10⁻¹⁴ | Globina de expresión general en los tejidos |
 | Mioglobina | 27,5 % | 9·10⁻⁸ | Almacén de oxígeno del músculo |
-
-<!-- RESULTADOS NR: PENDIENTES -->
 
 ### Interpretación
 
@@ -538,6 +583,7 @@ proteínas homólogas en toda su longitud y no de parecidos parciales.
 | 16S_ribosomal_RNA | NCBI, `ftp.ncbi.nlm.nih.gov/blast/db/` (descarga del 25/11/2026) |
 | Swiss-Prot | NCBI, `ftp.ncbi.nlm.nih.gov/blast/db/` (descarga del 25/11/2026) |
 | Genoma humano | GRCh38.p14, `GCF_000001405.40` (NCBI RefSeq) |
+| nr (ejercicio 4) | BLAST web del NCBI (BLASTP 2.18.0+), 02/12/2026, RID `H05PUBK1014` |
 | Secuencias de proteína | UniProt: P02144, P02768, P01178, P69905 |
 
 Todos los XML devueltos por BLAST y la salida por pantalla de cada script

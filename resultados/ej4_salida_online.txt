@@ -1,0 +1,85 @@
+Consulta: sp|P69905|HBA_HUMAN Hemoglobin subunit alpha OS=Homo sapiens OX=9606 GN=HBA1 PE=1 SV=2
+Longitud: 142 aa
+MVLSPADKTNVKAAWGKVGAHAGEYGAEALERMFLSFPTTKTYFPHFDLSHGSAQVKGHGKKVADALTNAVAHVDDMPNALSALSDLHAHKLRVDPVNFKLLSHCLLVTLAAHLPAEFTPAVHASLDKFLASVSTVLTSKYR
+[online] Reutilizando resultado guardado: ej4_blastp_nr_online.xml
+
+##############################################################################
+blastp contra nr - 10 mejores resultados
+##############################################################################
+
+Consulta: P69905.2 RecName: Full=Hemoglobin subunit alpha; AltName: Full=Alpha-globin; AltName: Full=Hemoglobin alpha chain; Contains: RecName: Full=Hemopressin [Homo sapiens]
+Longitud de la consulta: 142
+Hits encontrados: 10
+
+#1  gb|AAX29522.1|
+    hemoglobin alpha 2, partial [synthetic construct]
+    E-value: 3.32e-97 | Bitscore: 287.3 | Score: 734
+    Identidad: 142/142 (100.0 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 99.3 %
+
+#2  ref|NP_000508.1|
+    hemoglobin subunit alpha [Homo sapiens]
+    E-value: 4.86e-97 | Bitscore: 287.0 | Score: 733
+    Identidad: 142/142 (100.0 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 100.0 %
+
+#3  pdb|3IA3|B
+    Chain B, Hemoglobin subunit alpha [Homo sapiens]
+    E-value: 5.88e-97 | Bitscore: 287.0 | Score: 733
+    Identidad: 142/142 (100.0 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 97.9 %
+
+#4  gb|AKZ66543.1|
+    mutant hemoglobin alpha 2 globin chain [Homo sapiens]
+    E-value: 8.15e-97 | Bitscore: 286.2 | Score: 731
+    Identidad: 141/142 (99.3 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 100.0 %
+
+#5  gb|AXY55002.1|
+    mutant hemoglobin subunit alpha 2 [Homo sapiens]
+    E-value: 9.82e-97 | Bitscore: 286.2 | Score: 731
+    Identidad: 141/142 (99.3 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 100.0 %
+
+#6  gb|AAN04486.1|
+    hemoglobin alpha-2 [Homo sapiens]
+    E-value: 1.36e-96 | Bitscore: 285.8 | Score: 730
+    Identidad: 141/142 (99.3 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 100.0 %
+
+#7  gb|AAF72612.1|
+    alpha-2-globin [Homo sapiens]
+    E-value: 1.98e-96 | Bitscore: 285.4 | Score: 729
+    Identidad: 141/142 (99.3 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 100.0 %
+
+#8  tpe|SAI82135.1|
+    TPA: globin C1 [Homo sapiens]
+    E-value: 2.10e-96 | Bitscore: 286.6 | Score: 732
+    Identidad: 142/142 (100.0 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 80.2 %
+
+#9  ref|XP_030858703.1|
+    hemoglobin subunit alpha [Gorilla gorilla gorilla]
+    E-value: 2.52e-96 | Bitscore: 285.0 | Score: 728
+    Identidad: 141/142 (99.3 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 100.0 %
+
+#10  gb|ABF56145.1|
+    hemoglobin alpha 1-2 hybrid [Homo sapiens]
+    E-value: 3.91e-96 | Bitscore: 284.6 | Score: 727
+    Identidad: 141/142 (99.3 %) | Huecos: 0 (0.0 %)
+    Cobertura query: 100.0 % | Cobertura subject: 100.0 %
+
+Resumen por especie:
+Pos  Especie                           Ident.  Cob. Q   Bits   E-value
+  1  synthetic construct               100.0%  100.0%  287.3   3.3e-97
+  2  Homo sapiens                      100.0%  100.0%  287.0   4.9e-97
+  3  Homo sapiens                      100.0%  100.0%  287.0   5.9e-97
+  4  Homo sapiens                       99.3%  100.0%  286.2   8.1e-97
+  5  Homo sapiens                       99.3%  100.0%  286.2   9.8e-97
+  6  Homo sapiens                       99.3%  100.0%  285.8   1.4e-96
+  7  Homo sapiens                       99.3%  100.0%  285.4   2.0e-96
+  8  Homo sapiens                      100.0%  100.0%  286.6   2.1e-96
+  9  Gorilla gorilla gorilla            99.3%  100.0%  285.0   2.5e-96
+ 10  Homo sapiens                       99.3%  100.0%  284.6   3.9e-96

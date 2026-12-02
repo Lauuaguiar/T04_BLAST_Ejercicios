@@ -112,8 +112,14 @@ def blast_online(programa, base_datos, secuencia, archivo_xml, forzar=False, **o
         time.sleep(60)
 
     xml = _peticion({"CMD": "Get", "FORMAT_TYPE": "XML", "RID": rid})
-    archivo_xml.write_text(xml)
     archivo_rid.unlink(missing_ok=True)
+    # El NCBI puede dar la búsqueda por terminada (READY) y devolver un XML
+    # vacío con el error dentro (p. ej. "CPU usage limit was exceeded" en
+    # búsquedas muy costosas). No se guarda para no confundirlo con "sin hits".
+    error = re.search(r"<Iteration_message>([^<]*Error[^<]*)</Iteration_message>", xml)
+    if error:
+        raise RuntimeError(f"El NCBI no completó la búsqueda RID={rid}: {error.group(1)}")
+    archivo_xml.write_text(xml)
     print(f"[online] Respuesta recibida y guardada en {archivo_xml.name}")
     return archivo_xml
 
